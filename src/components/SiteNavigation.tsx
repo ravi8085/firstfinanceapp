@@ -1,5 +1,5 @@
 import { useEffect, useState, type ReactNode } from 'react';
-import { BookOpen, Calculator, ChartNoAxesCombined, Home, Landmark, MapPin, Menu, ShieldCheck, TrendingUp, X } from 'lucide-react';
+import { BookOpen, Calculator, ChartNoAxesCombined, Home, Landmark, MapPin, Menu, ReceiptText, ShieldCheck, TrendingUp, X } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
 
 type NavigationItem = { href: string; label: string; icon: LucideIcon };
@@ -16,6 +16,7 @@ const planningItems: NavigationItem[] = [
   { href: '/fixed-deposits', label: 'Fixed Deposits', icon: Landmark },
   { href: '/term-insurance', label: 'Term Insurance', icon: ShieldCheck },
   { href: '/knowledge', label: 'Knowledge', icon: BookOpen },
+  { href: '/tax-information', label: 'Tax & Take-home', icon: ReceiptText },
 ];
 
 const calculatorPaths = ['/calculator', '/fd-calculator', '/sip-calculator', '/nps-calculator', '/investment-calculator'];

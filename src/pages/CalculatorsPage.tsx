@@ -16,7 +16,7 @@ const tools: CalculatorTool[] = [
   { id: 'nps', href: '/nps-calculator', group: 'Investment Calculators', icon: PiggyBank, title: 'NPS calculator', description: 'Explore a retirement corpus and illustrative pension.' },
   { id: 'investment', href: '/investment-calculator', group: 'Investment Calculators', icon: ChartNoAxesCombined, title: 'Investment growth', description: 'Compare monthly or annual contributions over time.' },
   { id: 'bmi', group: 'Fitness Calculators', icon: Activity, title: 'BMI calculator', description: 'Estimate body mass index from height and weight.' },
-  { id: 'tax', icon: Calculator, title: 'Income Tax Calculator', description: 'Estimate tax using your own effective tax rate and deductions.' },
+  { id: 'tax', href: '/tax-information', icon: Calculator, title: 'Tax & take-home salary', description: 'Review India tax rules and estimate monthly salary after tax.' },
   { id: 'term', icon: ShieldCheck, title: 'Term Insurance Calculator', description: 'Estimate a life-cover gap and an assumption-based monthly budget.' },
   { id: 'emi', icon: Calculator, title: 'EMI Calculator', description: 'Estimate monthly loan payments and total interest.' },
   { id: 'lic', icon: ShieldCheck, title: 'LIC Calculator', description: 'Estimate premiums from a rate you enter; not an LIC quote.' },
@@ -38,7 +38,7 @@ export default function CalculatorsPage() {
   const investmentTools = tools.filter(tool => tool.group === 'Investment Calculators');
   const fitnessTools = tools.filter(tool => tool.group === 'Fitness Calculators');
   const otherTools = tools.filter(tool => !tool.group);
-  const renderTool = ({ id, icon: Icon, title }: CalculatorTool) => <button type="button" key={id} aria-pressed={selected === id} onClick={() => setSelected(id)}><Icon size={18} strokeWidth={1.8}/><span>{title}</span></button>;
+  const renderTool = ({ id, href, icon: Icon, title }: CalculatorTool) => href ? <a className="calc-selector-link" href={href} key={id}><Icon size={18} strokeWidth={1.8}/><span>{title}</span></a> : <button type="button" key={id} aria-pressed={selected === id} onClick={() => setSelected(id)}><Icon size={18} strokeWidth={1.8}/><span>{title}</span></button>;
   return <Shell eyebrow="PLAN WITH THE NUMBERS" title="Financial calculators" description="Choose a calculator and explore your numbers in this window."><div className="calc-selector-layout"><nav className="calc-selector" aria-label="Choose a calculator"><details className="calc-selector-group" open><summary><ChartNoAxesCombined size={18}/><span>Investment Calculators</span></summary>{investmentTools.map(renderTool)}</details><details className="calc-selector-group" open><summary><Activity size={18}/><span>Fitness Calculators</span></summary>{fitnessTools.map(renderTool)}</details><div className="calc-selector-standalone">{otherTools.map(renderTool)}</div></nav><section className="calc-preview" aria-live="polite"><div className="calc-preview-heading"><span>SELECTED CALCULATOR</span><h2>{active.title}</h2><p>{active.description}</p></div>{selected === 'fd' ? <FdCalculatorPage embedded /> : selected === 'sip' ? <SipCalculatorPage embedded /> : selected === 'nps' ? <NpsCalculatorPage embedded /> : selected === 'investment' ? <InvestmentCalculatorPage embedded /> : <UtilityCalculator key={selected} id={selected} />}</section></div><p className="calc-note">Calculations are estimates based on the values and assumptions you enter. Insurance results are not insurer quotes; confirm current product terms and rates with the provider.</p></Shell>;
 }
 

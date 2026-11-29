@@ -151,6 +151,7 @@ button,input,select,textarea{font-family:var(--font-body)}
 .mobile-field,.voice-panel,.city-benchmarks,.term-card-details{background:#151f30;border-color:#3b485c}
 .safety-grid>div,.allocation-row.highlighted{background:#1c293d;border-color:#3b485c;box-shadow:none}
 .safety-grid strong,.allocation-chart-summary>strong,.allocation-category,.allocation-row-heading>strong,.term-summary-table tbody th,.term-card-overview strong,.city-price-table th,.compact-totals b{color:#f4f6fa}
+.allocation-tax-overview{background:#17263a;border-color:#344963;border-left-color:#4e8de0;color:#d0d9e7}.allocation-tax-overview>strong{color:#f8c525}.allocation-tax-overview a,.allocation-tax-line>a{color:#80b8ff}.allocation-tax-line{background:#151f30;border-color:#34445a}.allocation-tax-line>strong{color:#aebbd0}.allocation-tax-line.tax-potential>strong{color:#77dbb9}.allocation-tax-line p{color:#c1cbda}
 .term-summary-table,.city-price-table,.fd-table{background:#151c2b;color:#d8e0eb;border-color:#313b4f}
 .term-summary-table thead,.city-price-table thead,.fd-table thead,.sip-table-wrap th{background:#202e43;color:#f8c525}
 .term-summary-table td,.term-summary-table th,.city-price-table td,.city-price-table th,.fd-table td,.fd-table th{border-color:#313b4f}
