@@ -42,12 +42,12 @@ export default function SiteNavigation({ activeHref, className = '', footer }: {
 
   return <>
     <header className={`unified-menu-header ${className}`}>
+      <button type="button" className="menu-trigger" aria-label={open ? 'Close navigation menu' : 'Open navigation menu'} aria-expanded={open} aria-controls="chanakya-menu-drawer" onMouseEnter={() => { if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) setOpen(true); }} onClick={() => setOpen(value => !value)}>{open ? <X size={22} /> : <Menu size={22} />}<span>Menu</span></button>
       <a href="/" className="sidebar-brand"><span className="sidebar-logo"><TrendingUp size={21} aria-hidden="true" /></span><span>Chanakya<small>FINANCE, SIMPLIFIED</small></span></a>
-      <button type="button" className="menu-trigger" aria-label={open ? 'Close navigation menu' : 'Open navigation menu'} aria-expanded={open} aria-controls="chanakya-menu-drawer" onClick={() => setOpen(value => !value)}>{open ? <X size={22} /> : <Menu size={22} />}<span>Menu</span></button>
     </header>
     {open && <>
       <button type="button" className="menu-backdrop" aria-label="Close navigation menu" onClick={close} />
-      <aside className="unified-sidebar" id="chanakya-menu-drawer" aria-label="Chanakya navigation">
+      <aside className="unified-sidebar" id="chanakya-menu-drawer" aria-label="Chanakya navigation" onMouseLeave={() => { if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) setOpen(false); }}>
         <div className="drawer-heading"><span>MENU</span><button type="button" className="drawer-close" aria-label="Close menu" onClick={close}><X size={20} /></button></div>
         <nav className="unified-site-nav" aria-label="Main navigation">
           <div className="sidebar-nav-group"><span className="sidebar-nav-heading">WORKSPACE</span>{renderItems(workspaceItems)}</div>
