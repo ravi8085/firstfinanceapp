@@ -76,3 +76,21 @@
 @media(max-width:760px){.landing-goal-compose-row{grid-template-columns:1fr;gap:9px}.landing-goal-compose-row>h1{text-align:left!important;font-size:18px!important}.landing-goal-entry{height:56px}.landing-goal-actions{width:100%;margin:12px 0 0;padding-left:0!important}.landing-goal-action{min-height:42px}}
 @media(max-width:600px){.landing-goal-actions{gap:9px}.landing-goal-action{width:calc(50% - 5px);min-height:40px;padding:7px 9px;font-size:13px!important}}
 
+/* Compact, aligned goal entry card on the landing page. */
+.landing-goals{box-sizing:border-box;padding:8px 18px 16px!important}
+.landing-goal-composer{box-sizing:border-box;width:min(1080px,calc(100% - 16px))!important;max-width:1080px!important;margin:0 auto;padding:17px 22px 14px;border-radius:16px}
+.landing-goal-compose-row{grid-template-columns:260px minmax(0,1fr);align-items:center;gap:14px;width:100%;margin:0}
+.landing-goal-compose-row>h1{display:flex;align-items:center;justify-content:flex-end;gap:9px;text-align:right!important;white-space:nowrap;font-size:15px!important;font-weight:650;line-height:1.25}
+.landing-goal-compose-row>h1 svg{flex:none;color:#f8c525}
+.landing-goal-compose-row .landing-goal-entry-wrap{width:100%;margin:0;gap:8px}
+.landing-goal-entry{box-sizing:border-box;height:56px;border-radius:11px}
+.landing-goal-mic{width:42px;height:44px}
+.landing-goal-actions{box-sizing:border-box;display:flex;justify-content:flex-start!important;gap:12px;width:100%;margin:10px 0 0;padding-left:274px!important}
+.landing-goal-action{box-sizing:border-box;width:calc(50% - 6px);min-width:0;min-height:42px;padding:8px 12px;border-radius:10px;font-size:13px!important}
+.landing-goal-feedback{box-sizing:border-box;min-height:0;margin:7px 0 0;padding-left:274px!important;font-size:12px!important;line-height:1.35}
+.landing-goal-browse{margin:6px 0 0 274px;font-size:12px}
+.landing-goal-browse summary{margin-left:0}
+@media(max-width:950px){.landing-goal-compose-row{grid-template-columns:235px minmax(0,1fr);gap:12px}.landing-goal-actions{padding-left:247px!important}.landing-goal-feedback{padding-left:247px!important}.landing-goal-browse{margin-left:247px}}
+@media(max-width:760px){.landing-goal-composer{width:min(620px,100%)!important;padding:16px 17px 13px}.landing-goal-compose-row{grid-template-columns:1fr;gap:8px}.landing-goal-compose-row>h1{justify-content:flex-start;text-align:left!important;font-size:16px!important}.landing-goal-actions{padding-left:0!important;margin-top:9px}.landing-goal-feedback{padding-left:0!important;margin-top:7px}.landing-goal-browse{margin:6px 0 0}.landing-goal-entry{height:52px}}
+@media(max-width:600px){.landing-goals{padding:8px 12px 14px!important}.landing-goal-composer{padding:14px 13px 12px}.landing-goal-compose-row>h1{font-size:15px!important}.landing-goal-compose-row .landing-goal-entry-wrap{gap:4px}.landing-goal-entry{height:49px;padding:0 10px}.landing-goal-entry input{font-size:14px}.landing-goal-mic{width:38px;height:42px}.landing-goal-actions{gap:8px}.landing-goal-action{width:calc(50% - 4px);min-height:40px;padding:7px 6px;font-size:12px!important}.landing-goal-feedback{font-size:11px!important}}
+

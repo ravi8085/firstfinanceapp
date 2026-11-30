@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { ArrowRight, LoaderCircle, Mic, Search } from 'lucide-react';
+import { ArrowRight, LoaderCircle, Mic, Search, Target } from 'lucide-react';
 import { financialGoals } from '@/data/financialGoals';
 
 interface RecognitionResult { isFinal: boolean; 0: { transcript: string } }
@@ -86,7 +86,7 @@ export default function LandingGoals({onSelect, onDemo}: {onSelect?: (goalName: 
 
   return <section className="landing-goals" aria-labelledby="landing-goals-title" ref={root}>
     <div className="landing-goal-composer">
-      <div className="landing-goal-compose-row"><h1 id="landing-goals-title">Enter your financial goal</h1><div className="landing-goal-entry-wrap">
+      <div className="landing-goal-compose-row"><h1 id="landing-goals-title"><Target size={19} aria-hidden="true"/>Enter your financial goal</h1><div className="landing-goal-entry-wrap">
         <label className="landing-goal-entry" htmlFor="financial-goal-input">
           <Search size={19} aria-hidden="true" />
           <input id="financial-goal-input" aria-label="Enter your financial goal" role="combobox" aria-autocomplete="list" aria-expanded={open && suggestions.length > 0} aria-controls="financial-goal-options" value={query} onChange={event => { setQuery(event.target.value); setSelected(null); setOpen(true); }} onFocus={() => setOpen(true)} onKeyDown={event => { if (event.key === 'Escape') setOpen(false); if (event.key === 'Enter' && suggestions[0]) { event.preventDefault(); choose(suggestions[0].key); } }} placeholder="e.g. Buying a house, children’s education" autoComplete="off" />

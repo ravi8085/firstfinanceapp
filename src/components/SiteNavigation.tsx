@@ -37,7 +37,7 @@ export default function SiteNavigation({ activeHref, className = '', footer }: {
 
   const renderItems = (links: NavigationItem[]) => links.map(({ href, label, icon: Icon }) => {
     const active = current === href || (href === '/calculators' && calculatorPaths.includes(current));
-    return <a className={`unified-nav-item${active ? ' unified-nav-active' : ''}`} href={href} key={href} aria-current={active ? 'page' : undefined} onClick={close} style={{ display: 'grid', gridTemplateColumns: '20px minmax(0, 1fr)', alignItems: 'center', columnGap: 11, minHeight: 42, padding: '9px 11px', whiteSpace: 'nowrap' }}><Icon size={19} strokeWidth={1.8} aria-hidden="true" style={{ gridColumn: 1, gridRow: 1, display: 'block' }} /><span style={{ gridColumn: 2, gridRow: 1, display: 'block', minWidth: 0, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', fontSize: 14, lineHeight: 1.2 }}>{label}</span></a>;
+    return <a className={`unified-nav-item${active ? ' unified-nav-active' : ''}`} href={href} key={href} aria-current={active ? 'page' : undefined} onClick={close} style={{ display: 'grid', gridTemplateColumns: '20px minmax(0, 1fr)', alignItems: 'center', columnGap: 10, boxSizing: 'border-box', minHeight: 38, padding: '6px 10px', whiteSpace: 'nowrap' }}><Icon size={18} strokeWidth={1.8} aria-hidden="true" style={{ gridColumn: 1, gridRow: 1, display: 'block' }} /><span style={{ gridColumn: 2, gridRow: 1, display: 'block', minWidth: 0, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', fontSize: 14, lineHeight: 1.2 }}>{label}</span></a>;
   });
 
   return <>
