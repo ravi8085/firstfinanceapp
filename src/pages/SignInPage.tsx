@@ -27,8 +27,8 @@ export default function SignInPage({ onDemo, initialError = '' }: { onDemo?: () 
     finally { setBusy(false); }
   };
   return <div className="welcome-shell landing-reference-shell">
-    <SiteNavigation activeHref="/" footer={<a className="sidebar-signin" href="#customer-signin"><LogIn size={17} aria-hidden="true"/><span>Sign in to start</span></a>} />
-    <main>
+    <SiteNavigation activeHref="/" className="landing-home-header" footer={<a className="sidebar-signin" href="#customer-signin"><LogIn size={17} aria-hidden="true"/><span>Sign in to start</span></a>} />
+    <main className="landing-home-main">
       <div className="landing-hero campaign-landing-hero landing-reference-hero">
         <div className="landing-hero-grid" aria-hidden="true" />
         <div className="landing-motto" aria-label="ధనం మూలం ఇదం జగత్ | धन ही इस संसार का आधार है। | Money is the foundation that runs this world"><span lang="te">ధనం మూలం ఇదం జగత్</span><span className="motto-divider" aria-hidden="true">|</span><span lang="hi">धन ही इस संसार का आधार है।</span><span className="motto-divider" aria-hidden="true">|</span><span lang="en">Money is the foundation that runs this world</span></div>

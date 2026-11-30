@@ -17,5 +17,6 @@ import "./knowledge-goals.css";
 import "./goal-journey.css";
 import "./landing-goal-search.css";
 import "./premium-enterprise-theme.css";
+import "./landing-reference-design.css";
 
 createRoot(document.getElementById("root")!).render(<App />);

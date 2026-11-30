@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { ArrowRight, LoaderCircle, Mic, Search, Target } from 'lucide-react';
+import { ArrowRight, LoaderCircle, Mic, Play, Search, Target } from 'lucide-react';
 import { financialGoals } from '@/data/financialGoals';
 
 interface RecognitionResult { isFinal: boolean; 0: { transcript: string } }
@@ -16,6 +16,12 @@ const goalAliases: Record<string, string[]> = {
   family_security: ['life insurance', 'family protection', 'term cover'],
   wealth: ['wealth creation', 'grow wealth', 'long term wealth'],
 };
+const featuredGoals = [
+  { key: 'home', label: 'Buying a home' },
+  { key: 'education', label: 'Children’s education' },
+  { key: 'retirement', label: 'Retirement corpus' },
+  { key: 'emergency', label: 'Emergency fund' },
+];
 
 function normalize(value: string) {
   return value.toLowerCase().replace(/[^a-z0-9\s]/g, ' ').replace(/\b(a|an|the|for|my)\b/g, ' ').replace(/\s+/g, ' ').trim();
@@ -74,29 +80,19 @@ export default function LandingGoals({onSelect, onDemo}: {onSelect?: (goalName: 
     catch { recognition.current = null; setListening(false); setVoiceMessage('Could not start the microphone. Type your goal instead.'); }
   };
 
-  const continueToSignIn = () => {
-    if (selectedGoal) {
-      document.getElementById('customer-signin')?.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      document.getElementById('customer-signin')?.focus({ preventScroll: true });
-      return;
-    }
-    setOpen(true);
-    document.getElementById('financial-goal-input')?.focus();
-  };
-
   return <section className="landing-goals" aria-labelledby="landing-goals-title" ref={root}>
     <div className="landing-goal-composer">
-      <div className="landing-goal-compose-row"><h1 id="landing-goals-title"><Target size={19} aria-hidden="true"/>Enter your financial goal</h1><div className="landing-goal-entry-wrap">
+      <div className="landing-goal-heading-row"><h1 id="landing-goals-title"><span className="landing-goal-heading-icon"><Target size={17} aria-hidden="true"/></span>Enter your financial goal</h1>{listening && <span className="landing-goal-listening" role="status">Listening… speak your goal</span>}</div>
+      <div className="landing-goal-compose-row"><div className="landing-goal-entry-wrap">
         <label className="landing-goal-entry" htmlFor="financial-goal-input">
           <Search size={19} aria-hidden="true" />
           <input id="financial-goal-input" aria-label="Enter your financial goal" role="combobox" aria-autocomplete="list" aria-expanded={open && suggestions.length > 0} aria-controls="financial-goal-options" value={query} onChange={event => { setQuery(event.target.value); setSelected(null); setOpen(true); }} onFocus={() => setOpen(true)} onKeyDown={event => { if (event.key === 'Escape') setOpen(false); if (event.key === 'Enter' && suggestions[0]) { event.preventDefault(); choose(suggestions[0].key); } }} placeholder="e.g. Buying a house, children’s education" autoComplete="off" />
         </label>
         <button type="button" className={`landing-goal-mic ${listening ? 'is-listening' : ''}`} onClick={startVoice} aria-label={listening ? 'Stop voice input' : 'Speak your goal'} title={listening ? 'Stop listening' : 'Speak your goal'}>{listening ? <LoaderCircle size={23} className="landing-goal-spinner" /> : <Mic size={23} />}</button>
         {open && suggestions.length > 0 && <div id="financial-goal-options" className="landing-goal-suggestions" role="listbox" aria-label="Matching financial goals">{suggestions.map(goal => <button type="button" role="option" aria-selected={selected===goal.key} key={goal.key} onMouseDown={event => event.preventDefault()} onClick={() => choose(goal.key)}><span><strong>{goal.name}</strong><small>{goal.description}</small></span><ArrowRight size={17} aria-hidden="true" /></button>)}</div>}
-      </div></div>
-      <div className="landing-goal-actions"><button type="button" className="landing-goal-action secondary" onClick={() => onDemo ? onDemo() : window.location.assign('/demo')}>Interactive demo</button><button type="button" className="landing-goal-action primary" onClick={continueToSignIn}>{selectedGoal ? 'Continue to sign in' : 'Sign in'} <ArrowRight size={17} aria-hidden="true" /></button></div>
-      <p className="landing-goal-feedback" role="status">{selectedGoal ? <><strong>{selectedGoal.name} selected.</strong> Sign in to add your salary and goal details.</> : voiceMessage || (query.length >= 2 && suggestions.length === 0 ? 'No exact match yet. Try “home”, “education”, “car”, or browse the goal list below.' : 'Choose a suggestion to start your plan.')}</p>
-      <details className="landing-goal-browse"><summary>Browse all {financialGoals.length} goals</summary><div>{financialGoals.map(goal => <button type="button" key={goal.key} onClick={() => choose(goal.key)}>{goal.name}</button>)}</div></details>
+      </div><button type="button" className="landing-goal-demo" onClick={() => onDemo ? onDemo() : window.location.assign('/demo')}><Play size={15} fill="currentColor" aria-hidden="true"/><span>Interactive demo</span></button></div>
+      <div className="landing-goal-footer"><p className="landing-goal-feedback" role="status">{selectedGoal ? <><strong>{selectedGoal.name} selected.</strong> Sign in below to add your salary and goal details.</> : voiceMessage || (query.length >= 2 && suggestions.length === 0 ? 'No exact match yet. Try “home”, “education”, “car”, or browse the goal list below.' : 'Choose a suggestion to start your plan.')}</p><details className="landing-goal-browse"><summary>Browse all {financialGoals.length} goals</summary><div>{financialGoals.map(goal => <button type="button" key={goal.key} onClick={() => choose(goal.key)}>{goal.name}</button>)}</div></details></div>
+      <div className="landing-goal-quick-picks" aria-label="Popular financial goals">{featuredGoals.map(goal => <button type="button" key={goal.key} aria-pressed={selected === goal.key} onClick={() => choose(goal.key)}>{goal.label}</button>)}</div>
     </div>
   </section>;
 }
