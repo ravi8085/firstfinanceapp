@@ -76,6 +76,30 @@
 @media(max-width:760px){.landing-goal-compose-row{grid-template-columns:1fr;gap:9px}.landing-goal-compose-row>h1{text-align:left!important;font-size:18px!important}.landing-goal-entry{height:56px}.landing-goal-actions{width:100%;margin:12px 0 0;padding-left:0!important}.landing-goal-action{min-height:42px}}
 @media(max-width:600px){.landing-goal-actions{gap:9px}.landing-goal-action{width:calc(50% - 5px);min-height:40px;padding:7px 9px;font-size:13px!important}}
 
+/* Goal-first landing hero: tighter vertical rhythm and a focused search panel. */
+.welcome-shell.landing-reference-shell .landing-reference-hero{min-height:0!important;padding:0 0 28px!important;overflow:hidden}
+.welcome-shell.landing-reference-shell .landing-reference-hero:before{inset:70px 0 0;background:linear-gradient(105deg,#090d16f7 0%,#0b1220ed 50%,#0c1625b8 100%)}
+.welcome-shell.landing-reference-shell .landing-reference-hero:after{inset:70px 0 0;background:linear-gradient(0deg,#0b0f19 0%,#0b0f1940 35%,transparent 75%)}
+.landing-reference-hero-art{top:70px;height:calc(100% - 70px);opacity:.36;object-position:right center;mask-image:linear-gradient(90deg,transparent 0%,#000 45%)}
+.welcome-shell .landing-motto{padding-top:13px!important;gap:5px 9px;font-size:14px!important}
+.welcome-shell .landing-motto span[lang="te"]{font-size:17px!important}
+.landing-goals{width:100%;max-width:1180px;margin:14px auto 0;padding:8px 22px 12px!important}
+.landing-goal-composer{width:min(1060px,100%)!important;max-width:1060px!important;padding:20px 24px 17px;border:1px solid #44546c;border-radius:20px;background:linear-gradient(145deg,#151e2eF5,#101827F7 70%,#122338F5);box-shadow:0 18px 55px #0005,inset 0 1px #ffffff0b}
+.landing-goal-compose-row{grid-template-columns:245px minmax(0,1fr);gap:16px}
+.landing-goal-compose-row>h1{font-size:16px!important}
+.landing-goal-entry{height:58px;border-color:#4a5a73;background:#0d1523;transition:border-color .18s,box-shadow .18s}
+.landing-goal-entry:focus-within{border-color:#39c4a2;box-shadow:0 0 0 3px #39c4a224}
+.landing-goal-actions{justify-content:flex-start;gap:12px;margin-top:12px}
+.landing-goal-action{min-width:0;width:calc(50% - 6px);min-height:46px;border-radius:10px;font-size:14px;font-weight:650}
+.landing-goal-action.secondary{background:#176080;border-color:#3182a1}
+.landing-goal-action.primary{background:#f8c525;border-color:#f8c525;color:#101827}
+.landing-goal-feedback{margin-top:10px!important;font-size:13px!important}
+.landing-goal-browse{width:100%;margin-top:9px}
+.landing-goal-browse summary{margin-left:0}
+.welcome-shell .landing-showcase{margin-top:14px}
+@media(max-width:950px){.welcome-shell.landing-reference-shell .landing-reference-hero{min-height:0!important}.landing-goals{margin-top:12px}.landing-goal-compose-row{grid-template-columns:190px minmax(0,1fr)}.landing-goal-actions{padding-left:206px}.landing-goal-feedback{padding-left:206px}.landing-goal-browse{margin-left:206px;width:calc(100% - 206px)}}
+@media(max-width:650px){.welcome-shell.landing-reference-shell .landing-reference-hero{min-height:0!important;padding-bottom:18px!important}.welcome-shell.landing-reference-shell .landing-reference-hero:before,.welcome-shell.landing-reference-shell .landing-reference-hero:after{inset:112px 0 0}.landing-reference-hero-art{top:112px;height:calc(100% - 112px);opacity:.26}.welcome-shell .landing-motto{padding:11px 14px 0!important;font-size:11px!important}.welcome-shell .landing-motto span[lang="te"]{font-size:14px!important}.landing-goals{padding:8px 13px 8px!important;margin-top:8px}.landing-goal-composer{width:100%!important;padding:16px 14px 13px}.landing-goal-compose-row{grid-template-columns:1fr;gap:10px}.landing-goal-compose-row>h1{justify-content:flex-start;text-align:left!important;font-size:15px!important}.landing-goal-entry{height:51px}.landing-goal-actions{padding-left:0;gap:8px}.landing-goal-action{width:calc(50% - 4px);min-height:42px;font-size:12px!important}.landing-goal-feedback{padding-left:0}.landing-goal-browse{width:100%;margin-left:0}.welcome-shell .landing-showcase{margin-top:12px}}
+
 /* Compact, aligned goal entry card on the landing page. */
 .landing-goals{box-sizing:border-box;padding:8px 18px 16px!important}
 .landing-goal-composer{box-sizing:border-box;width:min(1080px,calc(100% - 16px))!important;max-width:1080px!important;margin:0 auto;padding:17px 22px 14px;border-radius:16px}

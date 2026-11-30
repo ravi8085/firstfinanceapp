@@ -30,7 +30,7 @@ function newRegimeTax(taxableIncome: number) {
   return tax * 1.04;
 }
 
-export default function TaxInformationPage() {
+export default function TaxInformationPage({ embedded = false }: { embedded?: boolean }) {
   const [annualGross, setAnnualGross] = useState(1200000);
   const [monthlyPf, setMonthlyPf] = useState(1800);
   const [monthlyOther, setMonthlyOther] = useState(500);
@@ -47,7 +47,7 @@ export default function TaxInformationPage() {
 
   const updateNumber = (setter: (value: number) => void, max = 5000000) => (event: ChangeEvent<HTMLInputElement>) => setter(Math.max(0, Math.min(max, Number(event.target.value) || 0)));
 
-  return <div className="tax-page"><PublicHeader activeHref="/tax-information" /><main className="tax-main">
+  return <div className={`tax-page${embedded ? ' tax-embedded' : ''}`}>{!embedded && <PublicHeader activeHref="/tax-information" />}<main className="tax-main">
     <header className="tax-heading"><span className="tax-eyebrow"><ReceiptText size={17}/> TAX & SALARY TOOLS</span><h1>Understand your tax.<br/><em>Know your take-home.</em></h1><p>A practical guide to India’s new tax regime and an estimate of monthly salary after tax and payroll deductions.</p></header>
 
     <section className="tax-calculator" aria-labelledby="take-home-title">

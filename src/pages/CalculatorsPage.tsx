@@ -5,18 +5,19 @@ import { Activity, Bike, Calculator, Car, ChartNoAxesCombined, HeartPulse, Landm
 import LandingInvestmentCalculator from '@/components/home/LandingInvestmentCalculator';
 import PublicHeader from '@/components/PublicHeader';
 import SipCalculatorPage from './SipCalculatorPage';
+import TaxInformationPage from './TaxInformationPage';
 import { calculateFd, calculateNps } from '@/lib/standaloneCalculators';
 import './calculators.css';
 
 const money = (value: number) => new Intl.NumberFormat('en-IN', { style: 'currency', currency: 'INR', maximumFractionDigits: 0 }).format(value);
-type CalculatorTool = { id: string; href?: string; group?: string; icon: LucideIcon; title: string; description: string };
+type CalculatorTool = { id: string; group?: string; icon: LucideIcon; title: string; description: string };
 const tools: CalculatorTool[] = [
-  { id: 'fd', href: '/fd-calculator', group: 'Investment Calculators', icon: Landmark, title: 'FD calculator', description: 'Estimate a fixed deposit’s maturity value and interest.' },
-  { id: 'sip', href: '/sip-calculator', group: 'Investment Calculators', icon: TrendingUp, title: 'SIP calculator', description: 'Project monthly investing and see year-by-year growth.' },
-  { id: 'nps', href: '/nps-calculator', group: 'Investment Calculators', icon: PiggyBank, title: 'NPS calculator', description: 'Explore a retirement corpus and illustrative pension.' },
-  { id: 'investment', href: '/investment-calculator', group: 'Investment Calculators', icon: ChartNoAxesCombined, title: 'Investment growth', description: 'Compare monthly or annual contributions over time.' },
+  { id: 'fd', group: 'Investment Calculators', icon: Landmark, title: 'FD calculator', description: 'Estimate a fixed deposit’s maturity value and interest.' },
+  { id: 'sip', group: 'Investment Calculators', icon: TrendingUp, title: 'SIP calculator', description: 'Project monthly investing and see year-by-year growth.' },
+  { id: 'nps', group: 'Investment Calculators', icon: PiggyBank, title: 'NPS calculator', description: 'Explore a retirement corpus and illustrative pension.' },
+  { id: 'investment', group: 'Investment Calculators', icon: ChartNoAxesCombined, title: 'Investment growth', description: 'Compare monthly or annual contributions over time.' },
   { id: 'bmi', group: 'Fitness Calculators', icon: Activity, title: 'BMI calculator', description: 'Estimate body mass index from height and weight.' },
-  { id: 'tax', href: '/tax-information', icon: Calculator, title: 'Tax & take-home salary', description: 'Review India tax rules and estimate monthly salary after tax.' },
+  { id: 'tax', icon: Calculator, title: 'Tax & take-home salary', description: 'Review India tax rules and estimate monthly salary after tax.' },
   { id: 'term', icon: ShieldCheck, title: 'Term Insurance Calculator', description: 'Estimate a life-cover gap and an assumption-based monthly budget.' },
   { id: 'emi', icon: Calculator, title: 'EMI Calculator', description: 'Estimate monthly loan payments and total interest.' },
   { id: 'lic', icon: ShieldCheck, title: 'LIC Calculator', description: 'Estimate premiums from a rate you enter; not an LIC quote.' },
@@ -38,8 +39,8 @@ export default function CalculatorsPage() {
   const investmentTools = tools.filter(tool => tool.group === 'Investment Calculators');
   const fitnessTools = tools.filter(tool => tool.group === 'Fitness Calculators');
   const otherTools = tools.filter(tool => !tool.group);
-  const renderTool = ({ id, href, icon: Icon, title }: CalculatorTool) => href ? <a className="calc-selector-link" href={href} key={id}><Icon size={18} strokeWidth={1.8}/><span>{title}</span></a> : <button type="button" key={id} aria-pressed={selected === id} onClick={() => setSelected(id)}><Icon size={18} strokeWidth={1.8}/><span>{title}</span></button>;
-  return <Shell eyebrow="PLAN WITH THE NUMBERS" title="Financial calculators" description="Choose a calculator and explore your numbers in this window."><div className="calc-selector-layout"><nav className="calc-selector" aria-label="Choose a calculator"><details className="calc-selector-group" open><summary><ChartNoAxesCombined size={18}/><span>Investment Calculators</span></summary>{investmentTools.map(renderTool)}</details><details className="calc-selector-group" open><summary><Activity size={18}/><span>Fitness Calculators</span></summary>{fitnessTools.map(renderTool)}</details><div className="calc-selector-standalone">{otherTools.map(renderTool)}</div></nav><section className="calc-preview" aria-live="polite"><div className="calc-preview-heading"><span>SELECTED CALCULATOR</span><h2>{active.title}</h2><p>{active.description}</p></div>{selected === 'fd' ? <FdCalculatorPage embedded /> : selected === 'sip' ? <SipCalculatorPage embedded /> : selected === 'nps' ? <NpsCalculatorPage embedded /> : selected === 'investment' ? <InvestmentCalculatorPage embedded /> : <UtilityCalculator key={selected} id={selected} />}</section></div><p className="calc-note">Calculations are estimates based on the values and assumptions you enter. Insurance results are not insurer quotes; confirm current product terms and rates with the provider.</p></Shell>;
+  const renderTool = ({ id, icon: Icon, title }: CalculatorTool) => <button type="button" key={id} aria-pressed={selected === id} onClick={() => setSelected(id)}><Icon size={18} strokeWidth={1.8}/><span>{title}</span></button>;
+  return <Shell eyebrow="PLAN WITH THE NUMBERS" title="Financial calculators" description="Choose a calculator and explore your numbers in this window."><div className="calc-selector-layout"><nav className="calc-selector" aria-label="Choose a calculator"><details className="calc-selector-group" open><summary><ChartNoAxesCombined size={18}/><span>Investment Calculators</span></summary>{investmentTools.map(renderTool)}</details><details className="calc-selector-group" open><summary><Activity size={18}/><span>Fitness Calculators</span></summary>{fitnessTools.map(renderTool)}</details><div className="calc-selector-standalone">{otherTools.map(renderTool)}</div></nav><section className="calc-preview" aria-live="polite"><div className="calc-preview-heading"><span>SELECTED CALCULATOR</span><h2>{active.title}</h2><p>{active.description}</p></div>{selected === 'fd' ? <FdCalculatorPage embedded /> : selected === 'sip' ? <SipCalculatorPage embedded /> : selected === 'nps' ? <NpsCalculatorPage embedded /> : selected === 'investment' ? <InvestmentCalculatorPage embedded /> : selected === 'tax' ? <TaxInformationPage embedded /> : <UtilityCalculator key={selected} id={selected} />}</section></div><p className="calc-note">Calculations are estimates based on the values and assumptions you enter. Insurance results are not insurer quotes; confirm current product terms and rates with the provider.</p></Shell>;
 }
 
 type UtilityId = 'bmi' | 'tax' | 'term' | 'emi' | 'lic' | 'life' | 'health' | 'travel' | 'car' | 'bike';
