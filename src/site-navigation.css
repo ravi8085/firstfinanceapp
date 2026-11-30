@@ -24,6 +24,9 @@ body{overflow-x:hidden}
 .unified-site-nav>a:hover svg{color:#f5f6fa}
 .unified-site-nav>a.unified-nav-active,.unified-site-nav>a[aria-current=page]{background:#2867c8;border-color:#4b83d7;color:#fff;box-shadow:0 4px 12px #071e4b66}
 .unified-site-nav>a.unified-nav-active svg,.unified-site-nav>a[aria-current=page] svg{color:#fff}
+.unified-site-nav>a{display:flex!important;flex-direction:row!important;flex-wrap:nowrap!important;align-items:center!important;justify-content:flex-start!important;white-space:nowrap!important}
+.unified-site-nav>a>svg{display:block!important;flex:none!important;width:19px!important;height:19px!important}
+.unified-site-nav>a>span{display:block!important;flex:1!important;min-width:0!important;white-space:nowrap!important;line-height:1.2!important}
 .sidebar-footer{flex:none;padding:13px 0 0;border-top:1px solid #303746}
 .sidebar-signin{display:flex;align-items:center;justify-content:center;gap:9px;min-height:43px;padding:9px 10px;border:1px solid #354052;border-radius:9px;background:#202938;color:#edf2fa;font:700 13px 'Segoe UI',Arial,sans-serif;text-decoration:none;transition:background .16s ease,border-color .16s ease}
 .sidebar-signin:hover{background:#2c3749;border-color:#56657b}
