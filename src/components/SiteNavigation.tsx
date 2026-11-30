@@ -37,7 +37,7 @@ export default function SiteNavigation({ activeHref, className = '', footer }: {
 
   const renderItems = (links: NavigationItem[]) => links.map(({ href, label, icon: Icon }) => {
     const active = current === href || (href === '/calculators' && calculatorPaths.includes(current));
-    return <a className={active ? 'unified-nav-active' : undefined} href={href} key={href} aria-current={active ? 'page' : undefined} onClick={close}><Icon size={19} strokeWidth={1.8} aria-hidden="true" /><span>{label}</span></a>;
+    return <a className={`unified-nav-item${active ? ' unified-nav-active' : ''}`} href={href} key={href} aria-current={active ? 'page' : undefined} onClick={close}><Icon size={19} strokeWidth={1.8} aria-hidden="true" /><span>{label}</span></a>;
   });
 
   return <>
