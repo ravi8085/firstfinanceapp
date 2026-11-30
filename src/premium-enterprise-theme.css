@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+:root{
+  color-scheme:dark;
+  --background:225 18% 5%;--foreground:0 0% 96%;--card:225 16% 9%;--card-foreground:0 0% 96%;
+  --popover:225 16% 9%;--popover-foreground:0 0% 96%;--primary:218 95% 66%;--primary-foreground:225 20% 7%;
+  --secondary:190 96% 46%;--secondary-foreground:225 20% 7%;--muted:223 14% 14%;--muted-foreground:220 10% 66%;
+  --accent:218 45% 20%;--accent-foreground:0 0% 96%;--border:220 12% 19%;--input:220 12% 20%;--ring:218 95% 66%;
+  --font-display:'Inter','Segoe UI',sans-serif;--font-body:'Inter','Segoe UI',sans-serif;
+  --premium-bg:#08090b;--premium-panel:#101114;--premium-card:#151619;--premium-border:#282a30;
+  --premium-text:#f5f5f5;--premium-muted:#a1a1aa;--premium-blue:#5b8cff;--premium-cyan:#00c8e8;
+}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{background:var(--premium-bg)!important;color:var(--premium-text)!important;font-family:var(--font-body)!important}
+body,button,input,select,textarea{font-family:var(--font-body)!important}
+h1,h2,h3,h4,h5,h6{font-family:var(--font-display)!important;letter-spacing:-.035em}
+::selection{background:#5b8cff66;color:#fff}
+a{transition:color .18s ease,border-color .18s ease,background .18s ease}
+:focus-visible{outline:2px solid var(--premium-cyan)!important;outline-offset:3px}
+
+/* Shared navigation */
+.unified-menu-header,.site-header.app-header,.public-site-header,.welcome-shell .welcome-header{background:#0b0c0f!important;border-color:#25262a!important}
+.sidebar-brand,.site-header .cf-brand,.public-site-brand,.welcome-shell .welcome-header .cf-brand{color:#f5f5f5!important}
+.sidebar-brand small,.public-site-brand small,.welcome-shell .welcome-header .cf-brand small{color:#a1a1aa!important}
+.sidebar-logo,.site-header .cf-logo,.public-site-brand>span,.welcome-shell .welcome-header .cf-logo{background:linear-gradient(145deg,#5b8cff,#00aecd)!important;color:#071019!important}
+.menu-trigger{background:#151619!important;border-color:#303239!important;color:#f5f5f5!important}
+.menu-trigger:hover,.menu-trigger[aria-expanded=true]{background:#202229!important;border-color:#5b8cff!important}
+.unified-sidebar{background:#101114!important;border-color:#292b30!important;color:#f5f5f5!important}
+.unified-site-nav>a{color:#b5b7c0!important}
+.unified-site-nav>a svg{color:#a1a1aa!important}
+.unified-site-nav>a:hover{background:#191b20!important;color:#fff!important}
+.unified-site-nav>a.unified-nav-active,.unified-site-nav>a[aria-current=page]{background:#1a2b4d!important;border-color:#355b9c!important;color:#fff!important;box-shadow:inset 2px 0 var(--premium-blue)!important}
+.unified-site-nav>a.unified-nav-active svg,.unified-site-nav>a[aria-current=page] svg{color:var(--premium-cyan)!important}
+.sidebar-signin,.sidebar-signout{background:#17191e!important;border-color:#303239!important;color:#f4f4f5!important}
+.sidebar-signin:hover,.sidebar-signout:hover{background:#202229!important;border-color:#5b8cff!important}
+
+/* Consistent dark canvas, typography and surfaces across the app */
+.welcome-shell,.welcome-shell.landing-reference-shell,.overview-page,.planner-page,.term-insurance-page,.city-guide-page,.investment-directory,.knowledge-page,.calc-page,.sip-page,.tax-page,.interactive-demo-page{background:var(--premium-bg)!important;color:var(--premium-text)!important}
+.overview-heading h1,.planner-heading h1,.compact-planner-header h1,.city-guide-heading h1,.calc-heading h1,.sip-heading h1,.directory-hero-copy h1,.knowledge-hero h1,.tax-heading h1,.interactive-demo-heading h1{color:#f5f5f5!important}
+.overview-heading p,.planner-heading p,.directory-context,.city-guide-note,.tax-heading>p,.tax-section-heading>p,.sip-heading p,.interactive-demo-note,.knowledge-card p{color:var(--premium-muted)!important}
+.planner-card,.calc-preview,.calc-form,.calc-results,.calc-pension,.tax-calculator,.tax-fact-card,.tax-next-step,.directory-card,.horizon-card,.knowledge-card,.sip-input-card,.sip-result-card,.interactive-demo-inputs,.interactive-demo-results,.fd-offer,.planner-page .start-panel,.overview-page .start-panel,.plan-preview,.compact-breakdown,.result-hero,.planner-steps,.review-list,.safety-grid>*,.explore-grid>a,.city-locality-section,.city-price-table,.city-guide-table,.campaign-questions,.campaign-question-card{
+  background:linear-gradient(145deg,#141519,#101114 80%)!important;color:#f1f1f3!important;border-color:var(--premium-border)!important;box-shadow:0 14px 34px #0003!important
+}
+.calc-results,.takehome-result,.sip-result-card{background:linear-gradient(145deg,#10282e,#11171b)!important;border-color:#174653!important}
+.directory-hero,.knowledge-hero,.investment-horizons,.tax-main,.interactive-demo-main,.calc-main,.sip-main{color:var(--premium-text)!important}
+.directory-hero,.knowledge-hero{background:radial-gradient(ellipse at 88% 8%,#102d3b55,transparent 38%),linear-gradient(120deg,#090a0d,#101216)!important;border-color:var(--premium-border)!important}
+.horizon-period,.directory-kicker,.campaign-copy-kicker,.tax-eyebrow,.knowledge-card-top,.calc-heading>span,.sip-heading>span,.interactive-demo-heading>span,.cf-eyebrow{color:var(--premium-cyan)!important}
+.horizon-risk,.directory-risk,.cf-badge{background:#102c35!important;color:#8feaff!important;border-color:#205060!important}
+.directory-card a,.knowledge-sources a,.tax-sources a,.tax-next-step>a,.investment-map-heading>a{color:#78a6ff!important}
+.directory-card a:hover,.knowledge-sources a:hover,.tax-sources a:hover,.tax-next-step>a:hover{color:#00c8e8!important}
+.calc-page .calc-note,.sip-disclaimer,.sip-result-note,.city-guide-note,.cf-footnote,.cf-help,.calc-results p,.takehome-result>p{color:var(--premium-muted)!important}
+
+/* Form controls remain legible on every dark screen. */
+input:not([type=checkbox]):not([type=radio]):not([type=range]),select,textarea,.directory-search,.knowledge-controls label,.landing-goal-entry{background:#0d0f13!important;color:#f5f5f5!important;border-color:#343740!important}
+input::placeholder,textarea::placeholder,.landing-goal-entry input::placeholder{color:#858995!important;opacity:1}
+input:focus,select:focus,textarea:focus,.landing-goal-entry:focus-within{border-color:var(--premium-blue)!important;box-shadow:0 0 0 3px #5b8cff22!important}
+.calc-form label,.tax-inputs label,.landing-calculator-fields label{color:#e4e4e7!important}
+
+/* One restrained accent language for controls and selections. */
+.cf-button.cf-primary,.public-site-signin,.welcome-shell .landing-signin-link,.landing-goal-action.primary,.landing-start,.landing-frequency button[aria-pressed=true],.directory-filters button[aria-pressed=true],.knowledge-filters button[aria-pressed=true]{background:#5b8cff!important;border-color:#5b8cff!important;color:#07090d!important;box-shadow:0 8px 24px #5b8cff26!important}
+.cf-button.cf-primary:hover:not(:disabled),.public-site-signin:hover,.welcome-shell .landing-signin-link:hover,.landing-goal-action.primary:hover,.landing-start:hover{background:#7da5ff!important;border-color:#7da5ff!important}
+.cf-button.cf-secondary,.cf-text-button,.landing-goal-action.secondary{background:#17191e!important;border-color:#343740!important;color:#f4f4f5!important}
+.cf-button.cf-secondary:hover:not(:disabled),.landing-goal-action.secondary:hover{background:#22252c!important;border-color:#5b8cff!important}
+.calc-selector-group>button[aria-pressed=true],.calc-selector-standalone>button[aria-pressed=true]{background:#1a2b4d!important;border-color:#5b8cff!important;box-shadow:inset 3px 0 var(--premium-cyan)!important}
+.landing-goal-browse button,.landing-goal-suggestions button{background:#13151a!important;color:#ededf0!important;border-color:#30333a!important}
+.landing-goal-browse button:hover,.landing-goal-suggestions button:hover{background:#1a2230!important;border-color:#5b8cff!important}
+.cf-footer{background:#0d0e11!important;border-color:#25262a!important;color:#a1a1aa!important}
+
+/* Landing: visual language built from fine lines and interface surfaces, no media. */
+.welcome-shell.landing-reference-shell .landing-reference-hero{min-height:0!important;padding:0 0 35px!important;background:radial-gradient(ellipse at 78% 42%,#102733 0,transparent 40%),linear-gradient(115deg,#08090b,#0d1016 66%,#0b1117)!important;overflow:hidden!important}
+.welcome-shell.landing-reference-shell .landing-reference-hero:before{inset:0!important;background:linear-gradient(90deg,#08090bf7,#08090bdd 60%,#08090b99)!important}
+.welcome-shell.landing-reference-shell .landing-reference-hero:after{inset:0!important;background:linear-gradient(0deg,#08090b 0%,transparent 35%)!important}
+.landing-hero-grid{position:absolute;inset:0;z-index:-2;pointer-events:none;opacity:.26;background-image:linear-gradient(#9db6d00a 1px,transparent 1px),linear-gradient(90deg,#9db6d00a 1px,transparent 1px),radial-gradient(circle at 72% 38%,#00c8e822,transparent 36%);background-size:48px 48px,48px 48px,auto;mask-image:linear-gradient(90deg,transparent 0%,#000 44%,#000 100%)}
+.welcome-shell .landing-motto{color:#d9dce2!important;font-size:14px!important;text-shadow:none!important}
+.welcome-shell .landing-motto span[lang=te]{color:var(--premium-cyan)!important;font-size:17px!important}
+.welcome-shell .landing-motto span[lang=hi],.welcome-shell .landing-motto span[lang=en]{color:#d8d9de!important}
+.welcome-shell .landing-motto .motto-divider{color:#5b8cff!important}
+.landing-goal-composer{border-color:#30343d!important;background:linear-gradient(145deg,#121419f5,#101216f7)!important;box-shadow:0 20px 65px #0006,inset 0 1px #ffffff0b!important}
+.landing-goal-compose-row>h1{color:#f5f5f5!important}
+.landing-goal-compose-row>h1 svg,.landing-goal-entry>svg,.landing-goal-mic{color:var(--premium-cyan)!important}
+.landing-goal-entry{border-radius:11px!important}
+.landing-goal-actions{justify-content:flex-start!important}
+.landing-goal-feedback,.landing-goal-composer>p{color:#a1a1aa!important}
+.landing-goal-feedback strong,.landing-goal-browse,.landing-goal-browse summary{color:var(--premium-cyan)!important}
+.landing-showcase{display:flex!important;justify-content:center!important;max-width:1160px!important;margin:4px auto 20px!important}
+.landing-showcase>.signin-card{width:min(680px,100%)!important;max-width:680px!important;background:#111318!important;border-color:#292c33!important;box-shadow:0 20px 56px #0005!important}
+.landing-showcase .signin-card h2{color:#f5f5f5!important}
+.landing-showcase .signin-card>p,.signin-privacy{color:#a1a1aa!important}
+.landing-showcase .signin-card .cf-button{background:#15171c!important;border-color:#353841!important;color:#f5f5f5!important}
+.landing-showcase .signin-card .cf-button:hover{border-color:#5b8cff!important;background:#1a1d24!important}
+.landing-showcase .signin-privacy svg{color:var(--premium-cyan)!important}
+.finance-architecture{box-sizing:border-box;display:grid;grid-template-columns:minmax(250px,.72fr) minmax(0,1.28fr);align-items:center;gap:clamp(24px,5vw,74px);max-width:1320px;margin:48px auto;padding:0 clamp(20px,4vw,56px)}
+.finance-architecture-copy{max-width:430px}
+.finance-architecture-eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--premium-cyan);font:600 10px 'JetBrains Mono',monospace;letter-spacing:.12em}
+.finance-architecture-copy h2{margin:15px 0 12px;color:#f5f5f5;font-size:clamp(28px,3.2vw,43px);font-weight:550;line-height:1.12;letter-spacing:-.055em}
+.finance-architecture-copy h2 span{color:#8b929e}
+.finance-architecture-copy p{max-width:380px;color:#a1a1aa;font-size:14px;line-height:1.7}
+.finance-architecture-copy>a{display:inline-flex;align-items:center;gap:7px;margin-top:14px;color:#79a5ff;font-size:13px;font-weight:600;text-decoration:none}
+.finance-architecture-screen{position:relative;isolation:isolate;min-width:0;overflow:hidden;min-height:330px;padding:18px 20px 16px;border:1px solid #30343b;border-radius:14px;background:linear-gradient(140deg,#111318,#0e1217 56%,#10171b);box-shadow:0 30px 90px #0006,0 0 80px #00c8e808}
+.finance-architecture-screen-top{position:relative;z-index:2;display:flex;justify-content:space-between;gap:12px;padding-bottom:15px;border-bottom:1px solid #ffffff13;color:#787f8b;font:500 9px 'JetBrains Mono',monospace;letter-spacing:.08em}
+.finance-architecture-screen-top span:first-child{color:#ccd2dc}.finance-architecture-screen-top i,.finance-architecture-output-status i{display:inline-block;width:6px;height:6px;margin-right:7px;border-radius:50%;background:#00c8e8;box-shadow:0 0 10px #00c8e8}
+.finance-architecture-gridline{position:absolute;inset:44px 0 0;z-index:-1;opacity:.43;background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:31px 31px;mask-image:linear-gradient(180deg,#000,transparent 95%)}
+.finance-architecture-route{position:absolute;left:9%;right:9%;top:87px;height:114px;color:#2c7f98;opacity:.75}
+.finance-architecture-route svg{width:100%;height:100%;overflow:visible}.finance-architecture-route path{fill:none;stroke:#1f819a;stroke-width:1.2;stroke-dasharray:4 5;animation:architecture-flow 12s linear infinite}.finance-architecture-route circle{fill:#00c8e8;stroke:#10161c;stroke-width:4}
+.finance-architecture-nodes{position:relative;z-index:1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,1.5vw,18px);margin:31px 0 22px}
+.finance-architecture-node{position:relative;display:flex;min-width:0;min-height:118px;flex-direction:column;align-items:flex-start;justify-content:center;padding:16px 14px;border:1px solid #303640;border-radius:10px;background:#11151bed;box-shadow:0 13px 24px #0005;transition:transform .2s,border-color .2s,background .2s}
+.finance-architecture-node:hover{transform:translateY(-3px);border-color:#3b8194;background:#141c22}
+.finance-architecture-node-tag{position:absolute;right:10px;top:9px;color:#666d78;font:500 9px 'JetBrains Mono',monospace}
+.finance-architecture-node-icon{display:grid;place-items:center;width:34px;height:34px;margin-bottom:12px;border:1px solid #315365;border-radius:9px;background:#142630;color:var(--premium-cyan)}
+.finance-architecture-node strong{color:#f1f3f6;font-size:13px;font-weight:600}.finance-architecture-node small{margin-top:5px;color:#8f96a2;font-size:10px;line-height:1.35}
+.finance-architecture-node.node-2 .finance-architecture-node-icon{border-color:#344b70;background:#182235;color:#83aaff}.finance-architecture-node.node-3 .finance-architecture-node-icon{border-color:#225c63;background:#12292c;color:#69d6df}.finance-architecture-node.node-4 .finance-architecture-node-icon{border-color:#4d426c;background:#221c30;color:#b6a2ff}
+.finance-architecture-output{display:flex;align-items:center;gap:12px;padding:12px 14px;border:1px solid #293b40;border-radius:10px;background:linear-gradient(90deg,#122025,#12171c)}
+.finance-architecture-output-icon{display:grid;place-items:center;flex:none;width:32px;height:32px;border-radius:8px;background:#19343b;color:var(--premium-cyan)}
+.finance-architecture-output>div:nth-child(2){display:grid;gap:4px;min-width:0;flex:1}.finance-architecture-output>div:nth-child(2)>span{color:#838c98;font:500 8px 'JetBrains Mono',monospace;letter-spacing:.1em}.finance-architecture-output strong{overflow:hidden;color:#e9edf2;font-size:12px;font-weight:550;text-overflow:ellipsis;white-space:nowrap}
+.finance-architecture-output-status{flex:none;color:#8ab9bd;font:500 8px 'JetBrains Mono',monospace}.finance-architecture-side-label{margin-top:12px;color:#707986;font:500 8px 'JetBrains Mono',monospace;letter-spacing:.06em}
+.campaign-questions{max-width:1230px;margin:58px auto 30px;padding:32px;border:1px solid var(--premium-border);border-radius:16px;background:#101114!important}
+.campaign-questions-heading>span{color:var(--premium-cyan)!important;font:600 10px 'JetBrains Mono',monospace;letter-spacing:.12em}
+.campaign-questions-heading h2{color:#f5f5f5!important;font-size:clamp(25px,3vw,36px)}.campaign-questions-heading p,.campaign-questions-note{color:#a1a1aa!important}
+.campaign-questions-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:23px}
+.campaign-question-card{display:flex;min-width:0;min-height:214px;flex-direction:column;padding:18px;border:1px solid #282a30;border-radius:12px;background:linear-gradient(145deg,#151619,#101114)!important;text-decoration:none;transition:transform .2s,border-color .2s}
+.campaign-question-card:hover{transform:translateY(-3px);border-color:#476cae!important}
+.campaign-question-icon{display:grid;place-items:center;width:42px;height:42px;margin-bottom:20px;border:1px solid #315365;border-radius:10px;background:#142630;color:var(--premium-cyan)}
+.campaign-question-copy{flex:1}.campaign-question-copy h3{color:#f1f1f3!important;font-size:17px}.campaign-question-copy p{color:#a1a1aa!important;font-size:12px;line-height:1.55}
+.campaign-question-card>span:last-child{display:flex;align-items:center;gap:6px;margin-top:14px;color:#79a5ff;font-size:12px;font-weight:600}
+.investment-map-section{max-width:1320px;margin:55px auto;padding:0 clamp(18px,4vw,50px)}
+.investment-map-art{border-color:#2a3039!important;background:linear-gradient(145deg,#12151a,#0c1115)!important;box-shadow:0 20px 65px #0005!important}
+.investment-map-row{border-color:#2b3039!important;background:#11161b!important}
+.investment-map-options span{background:#151c23!important;border-color:#333a44!important;color:#dfe4ec!important}
+.investment-map-art-footer,.investment-map-source{color:#9299a5!important}
+@keyframes architecture-flow{to{stroke-dashoffset:-80}}
+
+@media(max-width:850px){.finance-architecture{grid-template-columns:1fr;gap:22px;margin:38px auto}.finance-architecture-copy{max-width:650px}.finance-architecture-screen{min-height:310px}.campaign-questions{margin:42px 18px 24px;padding:24px}.campaign-questions-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.finance-architecture{padding:0 14px;margin:28px auto}.finance-architecture-screen{min-height:0;padding:14px 12px}.finance-architecture-screen-top{font-size:7px}.finance-architecture-nodes{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:20px 0 12px}.finance-architecture-route{display:none}.finance-architecture-node{min-height:104px;padding:13px 11px}.finance-architecture-node-icon{width:30px;height:30px;margin-bottom:9px}.finance-architecture-output{gap:8px;padding:10px}.finance-architecture-output-status{font-size:7px}.campaign-questions{margin:32px 14px 18px;padding:18px}.campaign-questions-grid{grid-template-columns:1fr;gap:9px}.campaign-question-card{min-height:0;padding:15px}.campaign-question-icon{margin-bottom:13px}.welcome-shell.landing-reference-shell .landing-reference-hero{padding-bottom:20px!important}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.finance-architecture-node,.finance-architecture-route path,.campaign-question-card{transition:none;animation:none}.finance-architecture-node:hover,.campaign-question-card:hover{transform:none}}

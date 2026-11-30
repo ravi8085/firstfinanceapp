@@ -1,11 +1,9 @@
 import { ArrowRight } from 'lucide-react';
-import homeRetirementImage from '@/assets/marketing/first-home.webp';
-import lifeGoalsImage from '@/assets/marketing/family-milestones.webp';
-import retirementSavingsImage from '@/assets/marketing/retirement-together.webp';
+import { GraduationCap, HeartHandshake, House } from 'lucide-react';
 
 const questions = [
   {
-    image: homeRetirementImage,
+    icon: House,
     kicker: 'A PLACE TO CALL YOURS',
     title: "A home is where your next chapter begins.",
     detail: 'See how a home goal could fit into your monthly plan.',
@@ -13,7 +11,7 @@ const questions = [
     action: 'Explore goal calculators',
   },
   {
-    image: lifeGoalsImage,
+    icon: HeartHandshake,
     kicker: 'LIFE HAS MANY MILESTONES',
     title: 'The moments you celebrate are worth planning for.',
     detail: 'A car, a wedding, an education. Give each goal a place.',
@@ -21,7 +19,7 @@ const questions = [
     action: 'Build my plan',
   },
   {
-    image: retirementSavingsImage,
+    icon: GraduationCap,
     kicker: 'TIME TOGETHER MATTERS',
     title: 'Make room for the days you want to share.',
     detail: 'Explore what regular retirement saving could look like.',
@@ -38,8 +36,8 @@ export default function OriginalLandingSections() {
       <p>Explore different scenarios, then adjust the numbers to fit your life.</p>
     </div>
     <div className="campaign-questions-grid">
-      {questions.map(({ image, kicker, title, detail, href, action }) => <a className="campaign-question-card" href={href} key={title}>
-        <img src={image} alt="" loading="lazy" />
+      {questions.map(({ icon: Icon, kicker, title, detail, href, action }) => <a className="campaign-question-card" href={href} key={title}>
+        <span className="campaign-question-icon" aria-hidden="true"><Icon size={24} strokeWidth={1.7}/></span>
         <div className="campaign-question-copy">
           <span className="campaign-copy-kicker">{kicker}</span>
           <h3>{title}</h3>
