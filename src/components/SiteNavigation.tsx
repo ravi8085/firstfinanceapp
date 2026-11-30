@@ -48,7 +48,6 @@ export default function SiteNavigation({ activeHref, className = '', footer }: {
     {open && <>
       <button type="button" className="menu-backdrop" aria-label="Close navigation menu" onClick={close} />
       <aside className="unified-sidebar" id="chanakya-menu-drawer" aria-label="Chanakya navigation" onMouseLeave={() => { if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) setOpen(false); }}>
-        <div className="drawer-heading"><span>MENU</span><button type="button" className="drawer-close" aria-label="Close menu" onClick={close}><X size={20} /></button></div>
         <nav className="unified-site-nav" aria-label="Main navigation">
           <div className="sidebar-nav-group"><span className="sidebar-nav-heading">WORKSPACE</span>{renderItems(workspaceItems)}</div>
           <div className="sidebar-nav-group"><span className="sidebar-nav-heading">PLANNING</span>{renderItems(planningItems)}</div>
