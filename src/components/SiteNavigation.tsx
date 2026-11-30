@@ -41,7 +41,7 @@ export default function SiteNavigation({ activeHref, className = '', footer }: {
   });
 
   return <>
-    <header className={`unified-menu-header ${className}`}>
+    <header className={`unified-menu-header${open ? ' menu-is-open' : ''} ${className}`}>
       <button type="button" className="menu-trigger" aria-label={open ? 'Close navigation menu' : 'Open navigation menu'} aria-expanded={open} aria-controls="chanakya-menu-drawer" onMouseEnter={() => { if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) setOpen(true); }} onClick={() => setOpen(value => !value)}>{open ? <X size={22} /> : <Menu size={22} />}<span>Menu</span></button>
       <a href="/" className="sidebar-brand"><span className="sidebar-logo"><TrendingUp size={21} aria-hidden="true" /></span><span>Chanakya<small>FINANCE, SIMPLIFIED</small></span></a>
     </header>

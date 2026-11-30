@@ -2,7 +2,8 @@
 body{overflow-x:hidden}
 
 /* Compact shared header with the full menu inside an accessible hamburger drawer. */
-.unified-menu-header{box-sizing:border-box;position:sticky;z-index:50;top:0;display:flex;align-items:center;justify-content:space-between;gap:18px;width:100%;min-height:72px;padding:10px clamp(16px,3vw,34px);border-bottom:1px solid #303746;background:#11151d;box-shadow:0 7px 22px #0003}
+.unified-menu-header{box-sizing:border-box;position:sticky;z-index:50;top:0;display:flex;align-items:center;justify-content:flex-start;gap:14px;width:100%;min-height:72px;padding:10px clamp(16px,3vw,34px);border-bottom:1px solid #303746;background:#11151d;box-shadow:0 7px 22px #0003}
+.unified-menu-header.menu-is-open{z-index:122}
 .sidebar-brand{display:inline-flex;align-items:center;gap:11px;min-width:0;color:#f5f5f7;text-decoration:none;font-family:'Segoe UI',Arial,sans-serif;font-size:clamp(22px,1.9vw,29px);font-weight:750;letter-spacing:-.035em;white-space:nowrap}
 .sidebar-brand small{display:block;margin-top:3px;color:#91a0b2;font-size:8px;font-weight:700;letter-spacing:.17em}
 .sidebar-logo{display:grid;place-items:center;flex:none;width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,#35b994,#4bcea8);color:#08131a}
@@ -11,7 +12,7 @@ body{overflow-x:hidden}
 .menu-trigger:hover,.menu-trigger[aria-expanded=true]{border-color:#6482aa;background:#253247;color:#fff}
 .menu-trigger:focus-visible,.drawer-close:focus-visible,.unified-site-nav a:focus-visible,.sidebar-signin:focus-visible,.sidebar-signout:focus-visible{outline:2px solid #f8c525;outline-offset:3px}
 .menu-backdrop{position:fixed;z-index:120;inset:0;width:100%;height:100%;border:0;background:#030711a8;backdrop-filter:blur(2px);cursor:pointer;animation:menu-fade .18s ease both}
-.unified-sidebar{box-sizing:border-box;position:fixed;z-index:121;inset:0 auto 0 0;display:flex;flex-direction:column;width:min(340px,88vw);height:100dvh;padding:18px 15px 13px;border-right:1px solid #303a4a;background:#111722;color:#e7ebf3;font-family:'Segoe UI',Arial,sans-serif;box-shadow:18px 0 50px #0008;animation:menu-slide .2s ease both}
+.unified-sidebar{box-sizing:border-box;position:fixed;z-index:121;inset:var(--chanakya-header-height,72px) auto 0 0;display:flex;flex-direction:column;width:min(340px,88vw);height:auto;padding:18px 15px 13px;border-right:1px solid #303a4a;background:#111722;color:#e7ebf3;font-family:'Segoe UI',Arial,sans-serif;box-shadow:18px 0 50px #0008;animation:menu-slide .2s ease both}
 .drawer-heading{display:flex;align-items:center;justify-content:space-between;min-height:44px;padding:0 5px 11px;border-bottom:1px solid #303746;color:#9ba7b8;font-size:10px;font-weight:800;letter-spacing:.15em}
 .drawer-close{display:grid;place-items:center;width:38px;height:38px;border:0;border-radius:9px;background:#202938;color:#d6deea;cursor:pointer}
 .drawer-close:hover{background:#303b4d;color:#fff}
@@ -50,6 +51,7 @@ body{overflow-x:hidden}
 @keyframes menu-slide{from{opacity:.85;transform:translateX(-20px)}to{opacity:1;transform:translateX(0)}}
 @keyframes menu-fade{from{opacity:0}to{opacity:1}}
 @media(max-width:600px){
+  :root{--chanakya-header-height:64px}
   .unified-menu-header{min-height:64px;padding:8px 13px;gap:10px}
   .sidebar-brand{gap:9px;font-size:18px}
   .sidebar-brand small{font-size:7px;letter-spacing:.14em}
@@ -59,5 +61,6 @@ body{overflow-x:hidden}
   .unified-site-nav>a{min-height:46px;font-size:15px}
   .sidebar-signin{min-height:46px;font-size:14px}
 }
+@media(max-width:650px){body:has(.landing-reference-header){--chanakya-header-height:62px}}
 @media(prefers-reduced-motion:reduce){.menu-trigger,.unified-site-nav>a,.sidebar-signin,.sidebar-signout{transition:none}.menu-backdrop,.unified-sidebar{animation:none}}
 
