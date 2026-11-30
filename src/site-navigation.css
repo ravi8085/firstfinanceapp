@@ -2,7 +2,7 @@
 body{overflow-x:hidden}
 
 /* Compact shared header with the full menu inside an accessible hamburger drawer. */
-.unified-menu-header{box-sizing:border-box;position:sticky;z-index:50;top:0;display:flex;align-items:center;justify-content:flex-start;gap:14px;width:100%;min-height:72px;padding:10px clamp(16px,3vw,34px);border-bottom:1px solid #303746;background:#11151d;box-shadow:0 7px 22px #0003}
+.unified-menu-header{box-sizing:border-box;position:sticky;z-index:50;top:0;display:flex;align-items:center;justify-content:space-between;gap:14px;width:100%;min-height:72px;padding:10px clamp(16px,3vw,34px);border-bottom:1px solid #303746;background:#11151d;box-shadow:0 7px 22px #0003}
 .unified-menu-header.menu-is-open{z-index:122}
 .sidebar-brand{display:inline-flex;align-items:center;gap:11px;min-width:0;color:#f5f5f7;text-decoration:none;font-family:'Segoe UI',Arial,sans-serif;font-size:clamp(22px,1.9vw,29px);font-weight:750;letter-spacing:-.035em;white-space:nowrap}
 .sidebar-brand small{display:block;margin-top:3px;color:#91a0b2;font-size:8px;font-weight:700;letter-spacing:.17em}
