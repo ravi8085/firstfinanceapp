@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import { ShieldCheck, LogIn } from 'lucide-react';
 import { authClient } from '@/lib/auth';
-import OriginalLandingSections from '@/components/home/OriginalLandingSections';
 import SiteNavigation from '@/components/SiteNavigation';
 import InvestmentHorizonGraphic from '@/components/home/InvestmentHorizonGraphic';
 import LandingGoals from '@/components/home/LandingGoals';
@@ -40,7 +39,6 @@ export default function SignInPage({ onDemo, initialError = '' }: { onDemo?: () 
       </div>
       <FinanceArchitectureVisual />
       <InvestmentHorizonGraphic />
-      <OriginalLandingSections />
     </main><footer className="cf-footer"><span>© {new Date().getFullYear()} Chanakya Finance Solutions</span><span>Clarity today. Confidence tomorrow.</span></footer>
   </div>;
 }

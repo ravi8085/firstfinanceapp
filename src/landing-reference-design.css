@@ -10,12 +10,12 @@
 }
 .welcome-shell.landing-reference-shell,.welcome-shell.landing-reference-shell *{font-family:Inter,'Segoe UI',sans-serif!important}
 .welcome-shell.landing-reference-shell h1,.welcome-shell.landing-reference-shell h2,.welcome-shell.landing-reference-shell h3{font-family:Inter,'Segoe UI',sans-serif!important;letter-spacing:-.035em}
-.welcome-shell.landing-reference-shell .landing-home-header{position:sticky;top:0;justify-content:space-between;min-height:66px;padding:9px clamp(18px,4vw,48px);border-color:var(--landing-border);background:#fffffff0;backdrop-filter:blur(16px);box-shadow:0 5px 20px #0f172a08}
-.welcome-shell.landing-reference-shell .landing-home-header .sidebar-brand{color:var(--landing-ink)!important;font-size:23px}
-.welcome-shell.landing-reference-shell .landing-home-header .sidebar-brand small{color:var(--landing-muted)!important}
+.welcome-shell.landing-reference-shell .landing-home-header{position:sticky;top:0;justify-content:space-between;min-height:66px;padding:9px clamp(18px,4vw,48px);border-color:#252a33;background:#0b0e14f2;backdrop-filter:blur(16px);box-shadow:0 5px 20px #0f172a18}
+.welcome-shell.landing-reference-shell .landing-home-header .sidebar-brand{color:#f8fafc!important;font-size:23px}
+.welcome-shell.landing-reference-shell .landing-home-header .sidebar-brand small{color:#b8c2d1!important}
 .welcome-shell.landing-reference-shell .landing-home-header .sidebar-logo{width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,#2563eb,#1d4ed8)!important;color:#fff!important}
-.welcome-shell.landing-reference-shell .landing-home-header .menu-trigger{min-height:40px;border-color:var(--landing-border-strong);border-radius:11px;background:#fff!important;color:var(--landing-ink)!important;font-size:14px}
-.welcome-shell.landing-reference-shell .landing-home-header .menu-trigger:hover,.welcome-shell.landing-reference-shell .landing-home-header .menu-trigger[aria-expanded=true]{border-color:#93b4fb;background:#f8faff!important}
+.welcome-shell.landing-reference-shell .landing-home-header .menu-trigger{min-height:40px;border-color:#394354;border-radius:11px;background:#171c26!important;color:#f8fafc!important;font-size:14px}
+.welcome-shell.landing-reference-shell .landing-home-header .menu-trigger:hover,.welcome-shell.landing-reference-shell .landing-home-header .menu-trigger[aria-expanded=true]{border-color:#93b4fb;background:#202a3a!important}
 body:has(.landing-home-header) .unified-sidebar{border-color:var(--landing-border);background:#fff;color:var(--landing-ink);box-shadow:18px 0 50px #0f172a20}
 body:has(.landing-home-header) .drawer-heading{border-color:var(--landing-border);color:var(--landing-muted)}
 body:has(.landing-home-header) .drawer-close{background:#f1f5f9;color:var(--landing-secondary)}
