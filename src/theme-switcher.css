@@ -1,0 +1,115 @@
+/* App-wide appearance switch: light is the institutional default, dark is the sovereign palette. */
+:root,
+:root[data-chanakya-theme="light"] {
+  color-scheme: light;
+  --premium-bg: #ffffff;
+  --premium-border: #dfe5ef;
+  --premium-text: #111827;
+  --premium-muted: #526178;
+  --premium-blue: #2563eb;
+  --premium-cyan: #2563eb;
+  --chanakya-accent: #2563eb;
+  --chanakya-accent-contrast: #ffffff;
+  --chanakya-surface: #f7f9fc;
+  --chanakya-card: #ffffff;
+  --chanakya-ink: #111827;
+  --chanakya-muted: #526178;
+  --chanakya-border: #dfe5ef;
+}
+:root[data-chanakya-theme="dark"] {
+  color-scheme: dark;
+  --premium-bg: #090b0f;
+  --premium-border: #2a2e37;
+  --premium-text: #f5f6f8;
+  --premium-muted: #aeb7c6;
+  --premium-blue: #d6b23e;
+  --premium-cyan: #e0bd43;
+  --chanakya-accent: #d6b23e;
+  --chanakya-accent-contrast: #111318;
+  --chanakya-surface: #14171f;
+  --chanakya-card: #171a22;
+  --chanakya-ink: #f3f4f6;
+  --chanakya-muted: #aeb7c6;
+  --chanakya-border: #303540;
+}
+
+html[data-chanakya-theme] body { background: var(--premium-bg) !important; color: var(--premium-text) !important; }
+.unified-header-actions { display:flex; align-items:center; justify-content:flex-end; gap:12px; }
+.chanakya-theme-switch { display:inline-flex; align-items:center; gap:3px; padding:4px; border:1px solid #cbd5e1; border-radius:999px; background:#f8fafc; }
+.chanakya-theme-switch button { display:inline-flex; align-items:center; justify-content:center; gap:6px; min-height:32px; padding:0 12px; border:0; border-radius:999px; background:transparent; color:#64748b; font:600 12px 'Segoe UI',Arial,sans-serif; white-space:nowrap; cursor:pointer; transition:background .18s,color .18s,box-shadow .18s; }
+.chanakya-theme-switch button[aria-pressed="true"] { background:#2563eb; color:#fff; box-shadow:0 2px 6px #1e3a8a25; }
+.theme-short-label { display:none; }
+
+/* Light theme surfaces across planner, calculators and information pages. */
+html[data-chanakya-theme="light"] .unified-menu-header { background:#fff!important; border-color:#dfe5ef!important; box-shadow:0 4px 18px #0f172a0a!important; }
+html[data-chanakya-theme="light"] .sidebar-brand { color:#111827!important; }
+html[data-chanakya-theme="light"] .sidebar-brand small { color:#64748b!important; }
+html[data-chanakya-theme="light"] .sidebar-logo { background:#285ee8!important; color:#fff!important; }
+html[data-chanakya-theme="light"] .menu-trigger { background:#fff!important; border-color:#cbd5e1!important; color:#1e293b!important; }
+html[data-chanakya-theme="light"] .menu-trigger:hover,html[data-chanakya-theme="light"] .menu-trigger[aria-expanded="true"] { background:#eff6ff!important; border-color:#93b4fb!important; color:#1d4ed8!important; }
+html[data-chanakya-theme="light"] .chanakya-theme-switch { border-color:#cbd5e1; background:#f8fafc; }
+html[data-chanakya-theme="light"] .unified-sidebar { background:#fff!important; color:#111827!important; border-color:#dfe5ef!important; }
+html[data-chanakya-theme="light"] .unified-site-nav>a { color:#475569!important; }
+html[data-chanakya-theme="light"] .unified-site-nav>a svg { color:#64748b!important; }
+html[data-chanakya-theme="light"] .unified-site-nav>a:hover { background:#f1f5f9!important; color:#111827!important; }
+html[data-chanakya-theme="light"] .unified-site-nav>a.unified-nav-active,html[data-chanakya-theme="light"] .unified-site-nav>a[aria-current="page"] { background:#eff6ff!important; border-color:#bfd2fb!important; color:#1d4ed8!important; box-shadow:inset 2px 0 #2563eb!important; }
+html[data-chanakya-theme="light"] .unified-site-nav>a.unified-nav-active svg,html[data-chanakya-theme="light"] .unified-site-nav>a[aria-current="page"] svg { color:#2563eb!important; }
+html[data-chanakya-theme="light"] .sidebar-nav-heading,html[data-chanakya-theme="light"] .drawer-heading { color:#64748b!important; }
+html[data-chanakya-theme="light"] .drawer-heading,html[data-chanakya-theme="light"] .sidebar-footer { border-color:#e2e8f0!important; }
+html[data-chanakya-theme="light"] .drawer-close,html[data-chanakya-theme="light"] .sidebar-signin { background:#f8fafc!important; border-color:#dfe5ef!important; color:#111827!important; }
+html[data-chanakya-theme="light"] .sidebar-account-name { color:#111827!important; }
+html[data-chanakya-theme="light"] .sidebar-account-name small { color:#64748b!important; }
+html[data-chanakya-theme="light"] .overview-page,html[data-chanakya-theme="light"] .planner-page,html[data-chanakya-theme="light"] .term-insurance-page,html[data-chanakya-theme="light"] .city-guide-page,html[data-chanakya-theme="light"] .investment-directory,html[data-chanakya-theme="light"] .knowledge-page,html[data-chanakya-theme="light"] .calc-page,html[data-chanakya-theme="light"] .sip-page,html[data-chanakya-theme="light"] .tax-page,html[data-chanakya-theme="light"] .interactive-demo-page,html[data-chanakya-theme="light"] .welcome-shell { background:#fff!important; color:#111827!important; }
+html[data-chanakya-theme="light"] .planner-card,html[data-chanakya-theme="light"] .calc-preview,html[data-chanakya-theme="light"] .calc-form,html[data-chanakya-theme="light"] .calc-results,html[data-chanakya-theme="light"] .calc-pension,html[data-chanakya-theme="light"] .tax-calculator,html[data-chanakya-theme="light"] .tax-fact-card,html[data-chanakya-theme="light"] .tax-next-step,html[data-chanakya-theme="light"] .directory-card,html[data-chanakya-theme="light"] .horizon-card,html[data-chanakya-theme="light"] .knowledge-card,html[data-chanakya-theme="light"] .sip-input-card,html[data-chanakya-theme="light"] .sip-result-card,html[data-chanakya-theme="light"] .interactive-demo-inputs,html[data-chanakya-theme="light"] .interactive-demo-results,html[data-chanakya-theme="light"] .fd-offer,html[data-chanakya-theme="light"] .start-panel,html[data-chanakya-theme="light"] .plan-preview,html[data-chanakya-theme="light"] .compact-breakdown,html[data-chanakya-theme="light"] .result-hero,html[data-chanakya-theme="light"] .planner-steps,html[data-chanakya-theme="light"] .review-list,html[data-chanakya-theme="light"] .safety-grid>*,html[data-chanakya-theme="light"] .explore-grid>a,html[data-chanakya-theme="light"] .city-locality-section,html[data-chanakya-theme="light"] .city-price-table,html[data-chanakya-theme="light"] .city-guide-table,html[data-chanakya-theme="light"] .campaign-questions,html[data-chanakya-theme="light"] .campaign-question-card { background:#fff!important; color:#111827!important; border-color:#dfe5ef!important; box-shadow:0 8px 26px #0f172a0a!important; }
+html[data-chanakya-theme="light"] .overview-heading h1,html[data-chanakya-theme="light"] .planner-heading h1,html[data-chanakya-theme="light"] .compact-planner-header h1,html[data-chanakya-theme="light"] .city-guide-heading h1,html[data-chanakya-theme="light"] .calc-heading h1,html[data-chanakya-theme="light"] .sip-heading h1,html[data-chanakya-theme="light"] .directory-hero-copy h1,html[data-chanakya-theme="light"] .knowledge-hero h1,html[data-chanakya-theme="light"] .tax-heading h1,html[data-chanakya-theme="light"] .interactive-demo-heading h1 { color:#111827!important; }
+html[data-chanakya-theme="light"] .overview-heading p,html[data-chanakya-theme="light"] .planner-heading p,html[data-chanakya-theme="light"] .directory-context,html[data-chanakya-theme="light"] .city-guide-note,html[data-chanakya-theme="light"] .tax-heading>p,html[data-chanakya-theme="light"] .tax-section-heading>p,html[data-chanakya-theme="light"] .sip-heading p,html[data-chanakya-theme="light"] .interactive-demo-note,html[data-chanakya-theme="light"] .knowledge-card p { color:#526178!important; }
+html[data-chanakya-theme="light"] input:not([type=checkbox]):not([type=radio]):not([type=range]),html[data-chanakya-theme="light"] select,html[data-chanakya-theme="light"] textarea,html[data-chanakya-theme="light"] .directory-search,html[data-chanakya-theme="light"] .knowledge-controls label { background:#fff!important; color:#111827!important; border-color:#cbd5e1!important; }
+html[data-chanakya-theme="light"] input::placeholder,html[data-chanakya-theme="light"] textarea::placeholder { color:#94a3b8!important; }
+html[data-chanakya-theme="light"] .cf-button.cf-primary,html[data-chanakya-theme="light"] .public-site-signin,html[data-chanakya-theme="light"] .landing-goal-demo,html[data-chanakya-theme="light"] .landing-start,html[data-chanakya-theme="light"] .landing-frequency button[aria-pressed=true],html[data-chanakya-theme="light"] .directory-filters button[aria-pressed=true],html[data-chanakya-theme="light"] .knowledge-filters button[aria-pressed=true] { background:#2563eb!important; border-color:#2563eb!important; color:#fff!important; }
+
+/* Sovereign dark accents use gold while preserving existing charcoal surfaces. */
+html[data-chanakya-theme="dark"] .unified-menu-header { background:#0b0e13!important; border-color:#292d35!important; }
+html[data-chanakya-theme="dark"] .sidebar-brand { color:#f5f6f8!important; }
+html[data-chanakya-theme="dark"] .sidebar-logo { background:linear-gradient(135deg,#e2c15b,#b68a1d)!important; color:#151515!important; }
+html[data-chanakya-theme="dark"] .chanakya-theme-switch { border-color:#343943; background:#151820; }
+html[data-chanakya-theme="dark"] .chanakya-theme-switch button { color:#aeb7c6; }
+html[data-chanakya-theme="dark"] .chanakya-theme-switch button[aria-pressed="true"] { background:#d6b23e; color:#14161a; }
+html[data-chanakya-theme="dark"] .menu-trigger { border-color:#353b47!important; background:#171b23!important; color:#f1f2f4!important; }
+html[data-chanakya-theme="dark"] .unified-sidebar { border-color:#303540!important; background:#11151d!important; color:#e7ebf3!important; }
+html[data-chanakya-theme="dark"] .unified-site-nav>a.unified-nav-active,html[data-chanakya-theme="dark"] .unified-site-nav>a[aria-current="page"] { background:#4e4118!important; border-color:#9b7d20!important; color:#ffe28a!important; box-shadow:inset 2px 0 #d6b23e!important; }
+html[data-chanakya-theme="dark"] .unified-site-nav>a.unified-nav-active svg,html[data-chanakya-theme="dark"] .unified-site-nav>a[aria-current="page"] svg { color:#e0bd43!important; }
+html[data-chanakya-theme="dark"] .horizon-period,html[data-chanakya-theme="dark"] .directory-kicker,html[data-chanakya-theme="dark"] .campaign-copy-kicker,html[data-chanakya-theme="dark"] .tax-eyebrow,html[data-chanakya-theme="dark"] .knowledge-card-top,html[data-chanakya-theme="dark"] .calc-heading>span,html[data-chanakya-theme="dark"] .sip-heading>span,html[data-chanakya-theme="dark"] .interactive-demo-heading>span,html[data-chanakya-theme="dark"] .cf-eyebrow { color:#e0bd43!important; }
+html[data-chanakya-theme="dark"] .directory-card a,html[data-chanakya-theme="dark"] .knowledge-sources a,html[data-chanakya-theme="dark"] .tax-sources a,html[data-chanakya-theme="dark"] .tax-next-step>a,html[data-chanakya-theme="dark"] .investment-map-heading>a { color:#e0bd43!important; }
+html[data-chanakya-theme="dark"] .cf-button.cf-primary,html[data-chanakya-theme="dark"] .public-site-signin,html[data-chanakya-theme="dark"] .welcome-shell .landing-signin-link,html[data-chanakya-theme="dark"] .landing-goal-action.primary,html[data-chanakya-theme="dark"] .landing-goal-demo,html[data-chanakya-theme="dark"] .landing-start,html[data-chanakya-theme="dark"] .landing-frequency button[aria-pressed=true],html[data-chanakya-theme="dark"] .directory-filters button[aria-pressed=true],html[data-chanakya-theme="dark"] .knowledge-filters button[aria-pressed=true] { background:#d6b23e!important; border-color:#d6b23e!important; color:#13151a!important; box-shadow:0 8px 24px #d6b23e22!important; }
+html[data-chanakya-theme="dark"] .cf-button.cf-primary:hover:not(:disabled),html[data-chanakya-theme="dark"] .public-site-signin:hover,html[data-chanakya-theme="dark"] .landing-goal-demo:hover,html[data-chanakya-theme="dark"] .landing-start:hover { background:#e7c957!important; border-color:#e7c957!important; }
+html[data-chanakya-theme="dark"] input:focus,html[data-chanakya-theme="dark"] select:focus,html[data-chanakya-theme="dark"] textarea:focus { border-color:#d6b23e!important; box-shadow:0 0 0 3px #d6b23e24!important; }
+
+/* The landing reference is intentionally art-free; these overrides theme its own components. */
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell { --landing-bg:#0b0e13;--landing-card:#151820;--landing-elevated:#171a22;--landing-border:#303540;--landing-border-strong:#3a414e;--landing-ink:#f3f4f6;--landing-secondary:#c3cad5;--landing-muted:#9aa5b5;--landing-blue:#e0bd43;--landing-blue-hover:#edce5e;--landing-blue-soft:#d6b23e1f;--landing-shadow:0 12px 34px #0004; background:#0b0e13!important;color:#f3f4f6!important; }
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .landing-home-header { background:#0b0e13f5!important; border-color:#292d35!important; }
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .landing-home-header .sidebar-logo { background:linear-gradient(135deg,#e2c15b,#b68a1d)!important;color:#151515!important; }
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .landing-home-header .chanakya-theme-switch { border-color:#343943;background:#151820; }
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .landing-home-header .menu-trigger { background:#171b23!important;border-color:#353b47!important;color:#f1f2f4!important; }
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .landing-reference-hero,html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .landing-home-main { background:#0b0e13!important;color:#f3f4f6!important; }
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .landing-reference-hero { background:radial-gradient(ellipse at 50% 0,#22200f 0,transparent 56%),#0b0e13!important; }
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .landing-goal-composer { background:#151820!important;border-color:#303540!important; }
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .landing-goal-entry { background:#0f1218!important;border-color:#343a46!important; }
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .landing-goal-suggestions,html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .landing-goal-suggestions button,html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .landing-goal-browse>div { background:#171a22!important;border-color:#303540!important;color:#f3f4f6!important; }
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .landing-goal-suggestions strong,html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .landing-goal-browse button { color:#f3f4f6!important; }
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .landing-goal-quick-picks button { background:#171a22!important;border-color:#303540!important;color:#d5dae2!important; }
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .landing-showcase .signin-card { background:#151820!important;border-color:#303540!important; }
+
+@media(max-width:760px) {
+  .unified-menu-header { gap:8px; }
+  .unified-header-actions { gap:7px; }
+  .chanakya-theme-switch { gap:2px;padding:3px; }
+  .chanakya-theme-switch button { gap:4px;min-height:30px;padding:0 8px;font-size:11px; }
+}
+@media(max-width:540px) {
+  .chanakya-theme-switch button { width:34px;padding:0; }
+  .chanakya-theme-switch button>span:not(.theme-short-label) { display:none; }
+  .theme-short-label { display:inline; }
+  .chanakya-theme-switch button .theme-short-label { font-size:10px; }
+  .sidebar-brand { font-size:17px; }
+}
+@media(prefers-reduced-motion:reduce) { .chanakya-theme-switch button { transition:none; } }

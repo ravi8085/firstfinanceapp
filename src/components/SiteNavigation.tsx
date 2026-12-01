@@ -1,6 +1,7 @@
 import { useEffect, useState, type ReactNode } from 'react';
 import { BookOpen, Calculator, ChartNoAxesCombined, Home, Landmark, MapPin, Menu, ReceiptText, ShieldCheck, TrendingUp, X } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
+import ThemeSwitcher from './ThemeSwitcher';
 
 type NavigationItem = { href: string; label: string; icon: LucideIcon };
 
@@ -43,7 +44,7 @@ export default function SiteNavigation({ activeHref, className = '', footer }: {
   return <>
     <header className={`unified-menu-header${open ? ' menu-is-open' : ''} ${className}`}>
       <a href="/" className="sidebar-brand"><span className="sidebar-logo"><TrendingUp size={21} aria-hidden="true" /></span><span>Chanakya<small>FINANCE, SIMPLIFIED</small></span></a>
-      <button type="button" className="menu-trigger" aria-label={open ? 'Close navigation menu' : 'Open navigation menu'} aria-expanded={open} aria-controls="chanakya-menu-drawer" onMouseEnter={() => { if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) setOpen(true); }} onClick={() => setOpen(value => !value)}>{open ? <X size={22} /> : <Menu size={22} />}<span>Menu</span></button>
+      <div className="unified-header-actions"><ThemeSwitcher /><button type="button" className="menu-trigger" aria-label={open ? 'Close navigation menu' : 'Open navigation menu'} aria-expanded={open} aria-controls="chanakya-menu-drawer" onMouseEnter={() => { if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) setOpen(true); }} onClick={() => setOpen(value => !value)}>{open ? <X size={22} /> : <Menu size={22} />}<span>Menu</span></button></div>
     </header>
     {open && <>
       <button type="button" className="menu-backdrop" aria-label="Close navigation menu" onClick={close} />

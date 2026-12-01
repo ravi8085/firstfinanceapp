@@ -18,5 +18,6 @@ import "./goal-journey.css";
 import "./landing-goal-search.css";
 import "./premium-enterprise-theme.css";
 import "./landing-reference-design.css";
+import "./theme-switcher.css";
 
 createRoot(document.getElementById("root")!).render(<App />);
