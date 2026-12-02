@@ -31,6 +31,7 @@ export default function SignInPage({ onDemo, initialError = '' }: { onDemo?: () 
       <div className="landing-hero campaign-landing-hero landing-reference-hero">
         <div className="landing-hero-grid" aria-hidden="true" />
         <div className="landing-motto" aria-label="ధనం మూలం ఇదం జగత్ | धन ही इस संसार का आधार है। | Money is the foundation that runs this world"><span lang="te">ధనం మూలం ఇదం జగత్</span><span className="motto-divider" aria-hidden="true">|</span><span lang="hi">धन ही इस संसार का आधार है।</span><span className="motto-divider" aria-hidden="true">|</span><span lang="en">Money is the foundation that runs this world</span></div>
+        <div className="landing-intro-copy"><span>CHANAKYA · PERSONAL FINANCE, MADE CLEAR</span><h1>Make every rupee<br/><em>move you forward.</em></h1><p>See your cash flow, compare investment paths, and turn the goals you care about into a plan you can understand.</p></div>
         <LandingGoals onSelect={setSelectedGoalName} onDemo={onDemo} />
       </div>
       <div className="landing-showcase">

@@ -113,3 +113,275 @@ html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .landing
   .sidebar-brand { font-size:17px; }
 }
 @media(prefers-reduced-motion:reduce) { .chanakya-theme-switch button { transition:none; } }
+
+/* Dark agency-inspired treatment adapted to Chanakya's financial-planning product. */
+html[data-chanakya-theme="dark"] {
+  --premium-blue:#6b8cff;
+  --premium-cyan:#48d8f2;
+  --chanakya-accent:#8585ff;
+  --chanakya-accent-contrast:#fff;
+}
+html[data-chanakya-theme="dark"] body {
+  background:radial-gradient(ellipse at 76% -8%,#23204b55,transparent 36%),#090a0f!important;
+  color:#f5f6ff!important;
+}
+html[data-chanakya-theme="dark"] .unified-menu-header {
+  background:#090a0feF!important;
+  border-color:#ffffff12!important;
+  box-shadow:0 12px 35px #0005!important;
+  backdrop-filter:blur(18px);
+}
+html[data-chanakya-theme="dark"] .sidebar-logo {
+  background:linear-gradient(140deg,#5b8cff,#8b5cf6)!important;
+  color:#fff!important;
+  box-shadow:0 0 24px #596dff55;
+}
+html[data-chanakya-theme="dark"] .chanakya-theme-switch button[aria-pressed="true"] {
+  background:linear-gradient(110deg,#3978ff,#8357ee)!important;
+  color:#fff!important;
+  box-shadow:0 0 18px #5972ff45;
+}
+html[data-chanakya-theme="dark"] .chanakya-theme-switch,
+html[data-chanakya-theme="dark"] .menu-trigger {
+  border-color:#ffffff20!important;
+  background:#171923!important;
+  color:#e7e9f2!important;
+}
+html[data-chanakya-theme="dark"] .unified-sidebar {
+  background:#10121b!important;
+  border-color:#ffffff18!important;
+  box-shadow:20px 0 70px #0009!important;
+}
+html[data-chanakya-theme="dark"] .unified-site-nav>a.unified-nav-active,
+html[data-chanakya-theme="dark"] .unified-site-nav>a[aria-current="page"] {
+  background:linear-gradient(100deg,#263b79aa,#402b68aa)!important;
+  border-color:#7c87ff58!important;
+  color:#fff!important;
+  box-shadow:inset 2px 0 #7187ff,0 0 20px #685bff18!important;
+}
+html[data-chanakya-theme="dark"] .unified-site-nav>a.unified-nav-active svg,
+html[data-chanakya-theme="dark"] .unified-site-nav>a[aria-current="page"] svg { color:#93a5ff!important; }
+
+html[data-chanakya-theme="dark"] .overview-page,
+html[data-chanakya-theme="dark"] .planner-page,
+html[data-chanakya-theme="dark"] .term-insurance-page,
+html[data-chanakya-theme="dark"] .city-guide-page,
+html[data-chanakya-theme="dark"] .investment-directory,
+html[data-chanakya-theme="dark"] .knowledge-page,
+html[data-chanakya-theme="dark"] .calc-page,
+html[data-chanakya-theme="dark"] .sip-page,
+html[data-chanakya-theme="dark"] .tax-page,
+html[data-chanakya-theme="dark"] .interactive-demo-page,
+html[data-chanakya-theme="dark"] .welcome-shell {
+  background:transparent!important;
+  color:#f4f5fb!important;
+}
+html[data-chanakya-theme="dark"] .planner-card,
+html[data-chanakya-theme="dark"] .calc-preview,
+html[data-chanakya-theme="dark"] .calc-form,
+html[data-chanakya-theme="dark"] .calc-results,
+html[data-chanakya-theme="dark"] .calc-pension,
+html[data-chanakya-theme="dark"] .tax-calculator,
+html[data-chanakya-theme="dark"] .tax-fact-card,
+html[data-chanakya-theme="dark"] .tax-next-step,
+html[data-chanakya-theme="dark"] .directory-card,
+html[data-chanakya-theme="dark"] .horizon-card,
+html[data-chanakya-theme="dark"] .knowledge-card,
+html[data-chanakya-theme="dark"] .sip-input-card,
+html[data-chanakya-theme="dark"] .sip-result-card,
+html[data-chanakya-theme="dark"] .interactive-demo-inputs,
+html[data-chanakya-theme="dark"] .interactive-demo-results,
+html[data-chanakya-theme="dark"] .fd-offer,
+html[data-chanakya-theme="dark"] .start-panel,
+html[data-chanakya-theme="dark"] .plan-preview,
+html[data-chanakya-theme="dark"] .compact-breakdown,
+html[data-chanakya-theme="dark"] .result-hero,
+html[data-chanakya-theme="dark"] .planner-steps,
+html[data-chanakya-theme="dark"] .review-list,
+html[data-chanakya-theme="dark"] .safety-grid>*,
+html[data-chanakya-theme="dark"] .explore-grid>a,
+html[data-chanakya-theme="dark"] .city-locality-section,
+html[data-chanakya-theme="dark"] .city-price-table,
+html[data-chanakya-theme="dark"] .city-guide-table,
+html[data-chanakya-theme="dark"] .campaign-questions,
+html[data-chanakya-theme="dark"] .campaign-question-card {
+  background:linear-gradient(145deg,#191b27dd,#11131bdd)!important;
+  color:#f1f2f8!important;
+  border-color:#ffffff1c!important;
+  box-shadow:0 22px 60px #0004,inset 0 1px #ffffff09!important;
+  backdrop-filter:blur(18px);
+}
+html[data-chanakya-theme="dark"] .calc-results,
+html[data-chanakya-theme="dark"] .takehome-result,
+html[data-chanakya-theme="dark"] .sip-result-card {
+  background:radial-gradient(ellipse at 90% 0%,#5542a844,transparent 60%),linear-gradient(140deg,#18244a,#141522)!important;
+  border-color:#6785ff48!important;
+}
+html[data-chanakya-theme="dark"] .directory-hero,
+html[data-chanakya-theme="dark"] .knowledge-hero,
+html[data-chanakya-theme="dark"] .investment-horizons,
+html[data-chanakya-theme="dark"] .tax-main,
+html[data-chanakya-theme="dark"] .interactive-demo-main,
+html[data-chanakya-theme="dark"] .calc-main,
+html[data-chanakya-theme="dark"] .sip-main {
+  background:transparent!important;
+  color:#f4f5fb!important;
+}
+html[data-chanakya-theme="dark"] .directory-hero,
+html[data-chanakya-theme="dark"] .knowledge-hero {
+  background:radial-gradient(ellipse at 85% 5%,#40348a44,transparent 34%),linear-gradient(135deg,#11131c,#0c0d13)!important;
+  border-color:#ffffff18!important;
+}
+html[data-chanakya-theme="dark"] .overview-heading h1,
+html[data-chanakya-theme="dark"] .planner-heading h1,
+html[data-chanakya-theme="dark"] .compact-planner-header h1,
+html[data-chanakya-theme="dark"] .city-guide-heading h1,
+html[data-chanakya-theme="dark"] .calc-heading h1,
+html[data-chanakya-theme="dark"] .sip-heading h1,
+html[data-chanakya-theme="dark"] .directory-hero-copy h1,
+html[data-chanakya-theme="dark"] .knowledge-hero h1,
+html[data-chanakya-theme="dark"] .tax-heading h1,
+html[data-chanakya-theme="dark"] .interactive-demo-heading h1 { color:#f5f6fb!important; }
+html[data-chanakya-theme="dark"] .horizon-period,
+html[data-chanakya-theme="dark"] .directory-kicker,
+html[data-chanakya-theme="dark"] .campaign-copy-kicker,
+html[data-chanakya-theme="dark"] .tax-eyebrow,
+html[data-chanakya-theme="dark"] .knowledge-card-top,
+html[data-chanakya-theme="dark"] .calc-heading>span,
+html[data-chanakya-theme="dark"] .sip-heading>span,
+html[data-chanakya-theme="dark"] .interactive-demo-heading>span,
+html[data-chanakya-theme="dark"] .cf-eyebrow { color:#9ca6ff!important; }
+html[data-chanakya-theme="dark"] .directory-card a,
+html[data-chanakya-theme="dark"] .knowledge-sources a,
+html[data-chanakya-theme="dark"] .tax-sources a,
+html[data-chanakya-theme="dark"] .tax-next-step>a,
+html[data-chanakya-theme="dark"] .investment-map-heading>a { color:#8ab4ff!important; }
+html[data-chanakya-theme="dark"] .cf-button.cf-primary,
+html[data-chanakya-theme="dark"] .public-site-signin,
+html[data-chanakya-theme="dark"] .welcome-shell .landing-signin-link,
+html[data-chanakya-theme="dark"] .landing-goal-action.primary,
+html[data-chanakya-theme="dark"] .landing-goal-demo,
+html[data-chanakya-theme="dark"] .landing-start,
+html[data-chanakya-theme="dark"] .landing-frequency button[aria-pressed=true],
+html[data-chanakya-theme="dark"] .directory-filters button[aria-pressed=true],
+html[data-chanakya-theme="dark"] .knowledge-filters button[aria-pressed=true] {
+  background:linear-gradient(105deg,#397cff,#7958ed)!important;
+  border-color:#7185ff!important;
+  color:#fff!important;
+  box-shadow:0 7px 25px #5669ff3a!important;
+}
+html[data-chanakya-theme="dark"] .cf-button.cf-secondary,
+html[data-chanakya-theme="dark"] .cf-text-button,
+html[data-chanakya-theme="dark"] .landing-goal-action.secondary {
+  background:#191b25!important;
+  border-color:#ffffff20!important;
+  color:#e9eaf1!important;
+}
+html[data-chanakya-theme="dark"] input:not([type=checkbox]):not([type=radio]):not([type=range]),
+html[data-chanakya-theme="dark"] select,
+html[data-chanakya-theme="dark"] textarea,
+html[data-chanakya-theme="dark"] .directory-search,
+html[data-chanakya-theme="dark"] .knowledge-controls label,
+html[data-chanakya-theme="dark"] .landing-goal-entry {
+  background:#0d0f16!important;
+  color:#f1f2f8!important;
+  border-color:#ffffff25!important;
+}
+html[data-chanakya-theme="dark"] input:focus,
+html[data-chanakya-theme="dark"] select:focus,
+html[data-chanakya-theme="dark"] textarea:focus,
+html[data-chanakya-theme="dark"] .landing-goal-entry:focus-within {
+  border-color:#7387ff!important;
+  box-shadow:0 0 0 3px #7583ff2b!important;
+}
+html[data-chanakya-theme="dark"] .calc-selector-group>button[aria-pressed=true],
+html[data-chanakya-theme="dark"] .calc-selector-standalone>button[aria-pressed=true] {
+  background:#282954!important;border-color:#7e78ff!important;box-shadow:inset 3px 0 #9ca6ff!important;
+}
+
+/* Landing hero: editorial headline, soft circuitry and responsive bento product view. */
+.landing-intro-copy { width:min(850px,calc(100% - 40px)); margin:0 auto 26px; text-align:center; }
+.landing-intro-copy>span { color:#8fa3c5; font:600 10px 'JetBrains Mono',monospace; letter-spacing:.17em; }
+.landing-intro-copy h1 { margin:13px 0 11px; color:#f5f6fc; font-size:clamp(38px,6vw,68px); font-weight:580; line-height:.99; letter-spacing:-.065em; }
+.landing-intro-copy h1 em { color:transparent; background:linear-gradient(100deg,#90b4ff,#9f83ff 60%,#71e1ff); background-clip:text; font-style:normal; }
+.landing-intro-copy p { max-width:610px; margin:0 auto; color:#a5adbf; font-size:15px; line-height:1.65; }
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell { --landing-bg:#090a0f;--landing-card:#171923;--landing-elevated:#191b27;--landing-border:#ffffff1c;--landing-border-strong:#ffffff2a;--landing-ink:#f5f6fc;--landing-secondary:#c4c9d7;--landing-muted:#969fb2;--landing-blue:#7795ff;--landing-blue-hover:#9b86ff;--landing-blue-soft:#7387ff24;--landing-shadow:0 24px 70px #0006; background:#090a0f!important;color:#f5f6fc!important; }
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .landing-home-header { background:#090a0feF!important;border-color:#ffffff12!important; }
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .landing-home-header .sidebar-logo { background:linear-gradient(140deg,#5b8cff,#8b5cf6)!important;color:#fff!important;box-shadow:0 0 24px #596dff55; }
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .landing-reference-hero,
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .landing-home-main { background:transparent!important;color:#f4f5fb!important; }
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .landing-reference-hero { background:radial-gradient(ellipse at 18% 15%,#29386b38,transparent 38%),radial-gradient(ellipse at 88% 16%,#51356c30,transparent 35%),#090a0f!important; }
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .landing-hero-grid { opacity:.4;background-image:linear-gradient(#92aaff0a 1px,transparent 1px),linear-gradient(90deg,#92aaff0a 1px,transparent 1px),radial-gradient(circle at 74% 28%,#7c5cff18,transparent 36%);background-size:48px 48px,48px 48px,auto; }
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .landing-motto { border-color:#ffffff20;background:#151721b8;color:#e5e8f0!important;box-shadow:0 10px 40px #0004;backdrop-filter:blur(14px); }
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .landing-motto span[lang=te] { color:#a8a3ff!important; }
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .landing-motto .motto-divider { color:#648bff!important; }
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .landing-goal-composer,
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .landing-showcase>.signin-card { border-color:#ffffff20!important;background:linear-gradient(145deg,#191b27e8,#11131be8)!important;box-shadow:0 25px 65px #0006,inset 0 1px #ffffff10!important;backdrop-filter:blur(18px); }
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .landing-goal-composer:before,
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .landing-showcase>.signin-card:before { background:linear-gradient(90deg,transparent,#548bff,#a56aff,#54dcff,transparent)!important; }
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .landing-goal-entry { background:#0d0f16!important;border-color:#ffffff25!important; }
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .landing-goal-entry>svg,
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .landing-goal-mic { color:#8fa3ff!important; }
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .landing-goal-mic { background:#596eff24!important;border-color:#8a91ff28!important; }
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .landing-goal-suggestions,
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .landing-goal-suggestions button,
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .landing-goal-browse>div,
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .landing-goal-browse button { background:#171923!important;border-color:#ffffff20!important;color:#f0f2f8!important; }
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .landing-goal-quick-picks button { background:#181a24!important;border-color:#ffffff20!important;color:#d5d8e2!important; }
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .landing-showcase .signin-card h2 { color:#f5f6fc!important; }
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .signin-social-options .cf-button { background:#191b25!important;border-color:#ffffff24!important;color:#f1f2f8!important; }
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .finance-architecture-copy h2,
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .campaign-questions-heading h2,
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .campaign-question-copy h3 { color:#f4f5fb!important; }
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .finance-architecture-copy h2 span { color:#a3a8bc!important; }
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .finance-architecture-screen,
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .investment-map-art { border-color:#ffffff20!important;background:linear-gradient(145deg,#191b27e8,#10121ae8)!important;box-shadow:0 25px 65px #0006,inset 0 1px #ffffff0b!important;backdrop-filter:blur(18px); }
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .finance-architecture-node,
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .investment-map-row,
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .campaign-question-card { border-color:#ffffff1e!important;background:#171923!important; }
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .finance-architecture-node strong,
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .investment-map-art-header strong,
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .investment-map-row strong { color:#eff1f8!important; }
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .finance-architecture-output { border-color:#ffffff1e!important;background:#202233!important; }
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .finance-architecture-output strong { color:#eff1f8!important; }
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .investment-map-options span { border-color:#ffffff1e!important;background:#20222d!important;color:#d5d9e5!important; }
+html[data-chanakya-theme="dark"] .welcome-shell.landing-reference-shell .cf-footer { background:#0d0f16!important;border-color:#ffffff16!important;color:#969fb2!important; }
+.finance-architecture-screen,.investment-map-art { position:relative;isolation:isolate; }
+.finance-architecture-screen:after,.investment-map-art:after { position:absolute;z-index:-1;inset:-1px;border-radius:inherit;pointer-events:none;content:"";background:linear-gradient(130deg,#628eff16,transparent 32%,transparent 70%,#a96aff16); }
+.finance-architecture-node,.investment-map-row,.campaign-question-card,.planner-card,.calc-preview,.directory-card,.knowledge-card { transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease; }
+html[data-chanakya-theme="dark"] .finance-architecture-node:hover,
+html[data-chanakya-theme="dark"] .investment-map-row:hover,
+html[data-chanakya-theme="dark"] .campaign-question-card:hover,
+html[data-chanakya-theme="dark"] .explore-grid>a:hover,
+html[data-chanakya-theme="dark"] .knowledge-card:hover { transform:translateY(-3px);border-color:#8991ff60!important;box-shadow:0 14px 40px #0005,0 0 25px #7472ff16!important; }
+@keyframes chanakya-orbit-glow { 0%,100%{opacity:.6;transform:translateY(0)}50%{opacity:1;transform:translateY(-5px)} }
+html[data-chanakya-theme="dark"] .finance-architecture-output-status i,
+html[data-chanakya-theme="dark"] .finance-architecture-screen-top i { animation:chanakya-orbit-glow 3s ease-in-out infinite; }
+@media(max-width:760px) { .landing-intro-copy { width:calc(100% - 28px);margin-bottom:20px; }.landing-intro-copy h1 { font-size:clamp(34px,10vw,48px); }.landing-intro-copy p { font-size:14px; } }
+@media(prefers-reduced-motion:reduce) { .finance-architecture-node,.investment-map-row,.campaign-question-card,.planner-card,.calc-preview,.directory-card,.knowledge-card { transition:none; }.finance-architecture-node:hover,.investment-map-row:hover,.campaign-question-card:hover,.explore-grid>a:hover,.knowledge-card:hover { transform:none; } }
+
+/* Keep readable foreground text aligned with the selected theme on every route. */
+html[data-chanakya-theme="dark"] body :is(h1,h2,h3,h4,h5,h6,p,label,li,td,th,dt,dd,small,strong,em,span,summary,legend,figcaption,blockquote) {
+  color:#f3f4f8!important;
+}
+html[data-chanakya-theme="light"] body :is(h1,h2,h3,h4,h5,h6,p,label,li,td,th,dt,dd,small,strong,em,span,summary,legend,figcaption,blockquote) {
+  color:#111827!important;
+}
+html[data-chanakya-theme="dark"] body :is(input,select,textarea) { color:#f3f4f8!important; }
+html[data-chanakya-theme="light"] body :is(input,select,textarea) { color:#111827!important; }
+html[data-chanakya-theme="dark"] body :is(input,select,textarea)::placeholder { color:#aeb7c6!important; }
+html[data-chanakya-theme="light"] body :is(input,select,textarea)::placeholder { color:#64748b!important; }
+html[data-chanakya-theme="dark"] body a:not(.cf-button):not(.menu-trigger):not(.sidebar-signin) { color:#dbe5ff!important; }
+html[data-chanakya-theme="light"] body a:not(.cf-button):not(.menu-trigger):not(.sidebar-signin) { color:#111827!important; }
+html[data-chanakya-theme] body button :is(h1,h2,h3,h4,h5,h6,p,label,li,small,strong,em,span) { color:inherit!important; }
+html[data-chanakya-theme="dark"] .chanakya-theme-switch button,
+html[data-chanakya-theme="dark"] .menu-trigger,
+html[data-chanakya-theme="dark"] .cf-button,
+html[data-chanakya-theme="dark"] .landing-goal-demo { color:#f8f9ff!important; }
+html[data-chanakya-theme="dark"] body :is(.cf-button.cf-primary,.public-site-signin,.landing-signin-link,.landing-start,.landing-goal-action.primary) :is(span,strong) { color:#fff!important; }
+html[data-chanakya-theme="light"] .chanakya-theme-switch button[aria-pressed="true"],
+html[data-chanakya-theme="light"] .cf-button.cf-primary,
+html[data-chanakya-theme="light"] .public-site-signin,
+html[data-chanakya-theme="light"] .landing-goal-demo { color:#fff!important; }
+html[data-chanakya-theme="light"] body :is(.cf-button.cf-primary,.public-site-signin,.landing-signin-link,.landing-start,.landing-goal-action.primary) :is(span,strong) { color:#fff!important; }
+html[data-chanakya-theme="dark"] .chanakya-theme-switch button[aria-pressed="true"] { color:#fff!important; }
