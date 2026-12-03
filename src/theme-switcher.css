@@ -39,6 +39,8 @@ html[data-chanakya-theme] body { background: var(--premium-bg) !important; color
 .chanakya-theme-switch button { display:inline-flex; align-items:center; justify-content:center; gap:6px; min-height:32px; padding:0 12px; border:0; border-radius:999px; background:transparent; color:#64748b; font:600 12px 'Segoe UI',Arial,sans-serif; white-space:nowrap; cursor:pointer; transition:background .18s,color .18s,box-shadow .18s; }
 .chanakya-theme-switch button[aria-pressed="true"] { background:#2563eb; color:#fff; box-shadow:0 2px 6px #1e3a8a25; }
 .theme-short-label { display:none; }
+.theme-mode-label { cursor:default; }
+.theme-mode-label>span { color:#475569; }
 
 /* Light theme surfaces across planner, calculators and information pages. */
 html[data-chanakya-theme="light"] .unified-menu-header { background:#fff!important; border-color:#dfe5ef!important; box-shadow:0 4px 18px #0f172a0a!important; }
@@ -141,6 +143,8 @@ html[data-chanakya-theme="dark"] .chanakya-theme-switch button[aria-pressed="tru
   color:#fff!important;
   box-shadow:0 0 18px #5972ff45;
 }
+html[data-chanakya-theme="dark"] .theme-mode-label { color:#c5cbdb!important; }
+html[data-chanakya-theme="dark"] .theme-mode-label>span { color:#c5cbdb!important; }
 html[data-chanakya-theme="dark"] .chanakya-theme-switch,
 html[data-chanakya-theme="dark"] .menu-trigger {
   border-color:#ffffff20!important;
